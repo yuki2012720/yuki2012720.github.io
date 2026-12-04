@@ -1,0 +1,3365 @@
+[
+  {
+    "date": "2026-11-22",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "1952-04-19",
+      "platform": "剧场版",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/55/dc/634614_aKQEM.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/55/dc/634614_aKQEM.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/55/dc/634614_aKQEM.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/55/dc/634614_aKQEM.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/55/dc/634614_aKQEM.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/55/dc/634614_aKQEM.jpg",
+      "summary": "　　这一天，汤姆正百无聊赖戏耍杰瑞解闷儿，突然门铃声响起。女主人前去看门，原来是她的朋友将三只嗷嗷待哺憨态可掬的小猫送来寄养。女主人充满爱心地将小猫接进屋内，并嘱咐汤姆好好照看他们。不久女主人外出购物，汤姆责无旁贷担起了保护小猫们的重任。谁知，这三只小猫长着天使的外表，却有恶魔一般的心。他们百般戏耍汤姆，用尽一切狡黠伎俩。一旁看热闹的杰瑞幸灾乐祸，没想到自己也惹火烧身，遭到小猫们的戏弄。\r\n　　吃尽苦头的汤姆和杰瑞联合起来，决定好好教训这三只无法无天的小坏蛋。一场“大人”和“小鬼”的激烈较量就此展开……",
+      "name": "Triplet Trouble",
+      "name_cn": "三只小猫",
+      "tags": [
+        {
+          "name": "短片",
+          "count": 3,
+          "total_count": 105159
+        },
+        {
+          "name": "猫和老鼠",
+          "count": 2,
+          "total_count": 1653
+        },
+        {
+          "name": "1952",
+          "count": 1,
+          "total_count": 116
+        },
+        {
+          "name": "短編",
+          "count": 1,
+          "total_count": 148
+        },
+        {
+          "name": "剧场版",
+          "count": 1,
+          "total_count": 741938
+        },
+        {
+          "name": "搞笑",
+          "count": 1,
+          "total_count": 662102
+        },
+        {
+          "name": "1950s",
+          "count": 1,
+          "total_count": 184
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "三只小猫"
+        },
+        {
+          "key": "上映年度",
+          "value": "1952年4月19日"
+        },
+        {
+          "key": "片长",
+          "value": "7分钟"
+        },
+        {
+          "key": "IMDb",
+          "value": "tt0045262"
+        },
+        {
+          "key": "话数",
+          "value": "1"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 10,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1,
+          "6": 3,
+          "7": 3,
+          "8": 2,
+          "9": 1,
+          "10": 0
+        },
+        "score": 6.9
+      },
+      "collection": {
+        "on_hold": 0,
+        "dropped": 2,
+        "wish": 0,
+        "collect": 15,
+        "doing": 0
+      },
+      "id": 634614,
+      "eps": 1,
+      "total_episodes": 1,
+      "meta_tags": [
+        "剧场版"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-11-23",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2000-12-28",
+      "platform": "WEB",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/e3/59/49979_2ZJzR.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/e3/59/49979_2ZJzR.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/e3/59/49979_2ZJzR.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/e3/59/49979_2ZJzR.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/e3/59/49979_2ZJzR.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/e3/59/49979_2ZJzR.jpg",
+      "summary": "『あずまんがWeb大王』は、2000年12月28日よりキャラクター・アンド・アニメ・ドット・コム（キャラアニ.com）でストリーミング有料配信された実質日本初のWeb専用アニメーション。内容は、タイムカプセル用にビデオで映した映像というカメラ視点での映像となっている。\r\n\r\n開始時より当初の予定よりはるかに多いアクセスが殺到し、たびたびサーバーダウンが続きまた配信画質の低下も招き、2001年1月19日には一時配信休止、その後2001年3月にダウンロード販売に切り替え期間限定配信された。",
+      "name": "あずまんがWeb大王",
+      "name_cn": "阿滋漫画Web大王",
+      "tags": [
+        {
+          "name": "WEB",
+          "count": 55,
+          "total_count": 75411
+        },
+        {
+          "name": "短片",
+          "count": 47,
+          "total_count": 105167
+        },
+        {
+          "name": "2000",
+          "count": 43,
+          "total_count": 10968
+        },
+        {
+          "name": "漫画改",
+          "count": 37,
+          "total_count": 898689
+        },
+        {
+          "name": "搞笑",
+          "count": 34,
+          "total_count": 662258
+        },
+        {
+          "name": "J.C.STAFF",
+          "count": 25,
+          "total_count": 139869
+        },
+        {
+          "name": "阿兹漫画大王",
+          "count": 17,
+          "total_count": 572
+        },
+        {
+          "name": "校园",
+          "count": 17,
+          "total_count": 475593
+        },
+        {
+          "name": "亚细亚堂",
+          "count": 14,
+          "total_count": 3709
+        },
+        {
+          "name": "漫改",
+          "count": 12,
+          "total_count": 372655
+        },
+        {
+          "name": "OVA",
+          "count": 8,
+          "total_count": 374427
+        },
+        {
+          "name": "日本",
+          "count": 7,
+          "total_count": 320373
+        },
+        {
+          "name": "亜細亜堂",
+          "count": 7,
+          "total_count": 1465
+        },
+        {
+          "name": "浅野文彰",
+          "count": 5,
+          "total_count": 5
+        },
+        {
+          "name": "番外",
+          "count": 3,
+          "total_count": 4495
+        },
+        {
+          "name": "Webアニメ",
+          "count": 3,
+          "total_count": 193
+        },
+        {
+          "name": "治愈",
+          "count": 2,
+          "total_count": 310457
+        },
+        {
+          "name": "2000s",
+          "count": 2,
+          "total_count": 3089
+        },
+        {
+          "name": "ONA",
+          "count": 2,
+          "total_count": 599
+        },
+        {
+          "name": "日本动画",
+          "count": 2,
+          "total_count": 36260
+        },
+        {
+          "name": "补番",
+          "count": 1,
+          "total_count": 10605
+        },
+        {
+          "name": "2000年12月",
+          "count": 1,
+          "total_count": 22
+        },
+        {
+          "name": "短片集",
+          "count": 1,
+          "total_count": 2818
+        },
+        {
+          "name": "阿滋漫画大王",
+          "count": 1,
+          "total_count": 5
+        },
+        {
+          "name": "あずまんが大王",
+          "count": 1,
+          "total_count": 6
+        },
+        {
+          "name": "网络篇",
+          "count": 1,
+          "total_count": 1
+        },
+        {
+          "name": "6分",
+          "count": 1,
+          "total_count": 2744
+        },
+        {
+          "name": "桑島法子",
+          "count": 1,
+          "total_count": 247
+        },
+        {
+          "name": "2000年",
+          "count": 1,
+          "total_count": 590
+        },
+        {
+          "name": "其它",
+          "count": 1,
+          "total_count": 922
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "阿滋漫画Web大王"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "笑园漫画Web大王"
+            },
+            {
+              "v": "阿滋漫画大王 网络篇"
+            },
+            {
+              "v": "阿滋漫画大王 WEB"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "1"
+        },
+        {
+          "key": "放送开始",
+          "value": "2000年12月28日"
+        },
+        {
+          "key": "放送星期",
+          "value": "星期四"
+        },
+        {
+          "key": "其他",
+          "value": "付费Web动画形式"
+        },
+        {
+          "key": "原作",
+          "value": "あずまきよひこ"
+        },
+        {
+          "key": "导演",
+          "value": "浅野文彰"
+        },
+        {
+          "key": "企画",
+          "value": "キャラクター・アンド・アニメ・ドット・コム"
+        },
+        {
+          "key": "制作",
+          "value": "キャラクター・アンド・アニメ・ドット・コム"
+        },
+        {
+          "key": "选角协力",
+          "value": "C.P.U. GO"
+        },
+        {
+          "key": "音响制作协力",
+          "value": "C.P.U. GO"
+        },
+        {
+          "key": "制片人",
+          "value": "木場正博"
+        },
+        {
+          "key": "制作主任",
+          "value": "藤原邦彦"
+        }
+      ],
+      "rating": {
+        "rank": 5436,
+        "total": 160,
+        "count": {
+          "1": 0,
+          "2": 3,
+          "3": 0,
+          "4": 4,
+          "5": 22,
+          "6": 72,
+          "7": 38,
+          "8": 13,
+          "9": 3,
+          "10": 5
+        },
+        "score": 6.3
+      },
+      "collection": {
+        "on_hold": 14,
+        "dropped": 13,
+        "wish": 135,
+        "collect": 315,
+        "doing": 13
+      },
+      "id": 49979,
+      "eps": 1,
+      "total_episodes": 1,
+      "meta_tags": [
+        "漫画改",
+        "WEB"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-11-24",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2006-10-04",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/bb/4b/12785_2cCX3.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/bb/4b/12785_2cCX3.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/bb/4b/12785_2cCX3.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/bb/4b/12785_2cCX3.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/bb/4b/12785_2cCX3.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/bb/4b/12785_2cCX3.jpg",
+      "summary": " 让无数人倾心的名作《银河铁道999》在2003年放映的续集《银河铁道物语》所描写的隐藏在无限宇宙里  \r\n的神秘，可以算得上是松本零士的集大成作品，它保留了《银河铁道999》的世界观，以高质量的映像来表现  \r\n美丽的宇宙空间以及精密设计的列车。在《银河铁道物语》迎来感动的最终回的1年后，银河铁道管理局紧急  \r\n来电，空间铁道警备队又下达了新的出动命令。——银河铁道无法阻止的行星、被改写的星辰记忆、被迫分  \r\n离的父子。《银河铁道物语》的续篇剧场版《银河铁道物语～遗忘了时间的行星～》于2005年夏天，以松本  \r\n零士先生为中心的构想会议悄然召开。之后，制作与脚本工作开始同时进行，到了2006年3月的东京国际动画  \r\n展上正式发表。最近的消息显示，在剧场版之前，新一季的TV版《银河铁道物语II～永远的分歧点～》播出  \r\n日期就定在今年秋天。  \r\n为了能带给喜欢《银河铁道》系列的观众们最大的感动和正经，《永远的分歧点》在剧情上经过了反复  \r\n的推敲，画面处理也运用了各种手段，作为衔接前作的重要桥梁作品展现在新世纪的观众面前。  \r\n故事的主人公依然是空间铁路警备队SDFシリウス小队的有纪学。SDF的任务是守护关乎人们生活和命运  \r\n的银河铁道，在宇宙中维护银河铁道的正常运行、处理各种交通线路发生的事故、抢救自然灾害和救命急  \r\n救、讨伐宇宙海盗等。有纪学继承了父亲的遗志，在同伴们的互帮互助下完成了一个又一个困难的任务。但  \r\n是，一个认识他过世的父亲的人的出现，扭转了故事的发展，他就是ケフェウス小队的队长ガイ·ローレン  \r\nス。ローレンス对学说：“作为SDF，我不认同你的父亲。”……",
+      "name": "銀河鉄道物語 ～永遠への分岐点～",
+      "name_cn": "银河铁道物语II 永远的分歧点",
+      "tags": [
+        {
+          "name": "2006",
+          "count": 20,
+          "total_count": 35000
+        },
+        {
+          "name": "TV",
+          "count": 19,
+          "total_count": 1453938
+        },
+        {
+          "name": "银河铁道物语",
+          "count": 11,
+          "total_count": 41
+        },
+        {
+          "name": "PlanetEntertainment",
+          "count": 11,
+          "total_count": 43
+        },
+        {
+          "name": "科幻",
+          "count": 9,
+          "total_count": 262113
+        },
+        {
+          "name": "松本零士",
+          "count": 8,
+          "total_count": 932
+        },
+        {
+          "name": "日本",
+          "count": 5,
+          "total_count": 319003
+        },
+        {
+          "name": "2006年10月",
+          "count": 4,
+          "total_count": 3034
+        },
+        {
+          "name": "SF",
+          "count": 3,
+          "total_count": 7294
+        },
+        {
+          "name": "山野边一记",
+          "count": 2,
+          "total_count": 4
+        },
+        {
+          "name": "星辰大海",
+          "count": 2,
+          "total_count": 122
+        },
+        {
+          "name": "山田靖智",
+          "count": 2,
+          "total_count": 52
+        },
+        {
+          "name": "冨永恒雄",
+          "count": 2,
+          "total_count": 84
+        },
+        {
+          "name": "富永恒雄",
+          "count": 2,
+          "total_count": 23
+        },
+        {
+          "name": "望月智充",
+          "count": 1,
+          "total_count": 3458
+        },
+        {
+          "name": "池田昌子",
+          "count": 1,
+          "total_count": 31
+        },
+        {
+          "name": "planet",
+          "count": 1,
+          "total_count": 10
+        },
+        {
+          "name": "6分",
+          "count": 1,
+          "total_count": 2742
+        },
+        {
+          "name": "石田彰",
+          "count": 1,
+          "total_count": 7367
+        },
+        {
+          "name": "机战",
+          "count": 1,
+          "total_count": 52546
+        },
+        {
+          "name": "日本动画",
+          "count": 1,
+          "total_count": 36239
+        },
+        {
+          "name": "漫画改",
+          "count": 1,
+          "total_count": 896671
+        },
+        {
+          "name": "TVA",
+          "count": 1,
+          "total_count": 16427
+        },
+        {
+          "name": "关于银河铁道物语第二季",
+          "count": 1,
+          "total_count": 1
+        },
+        {
+          "name": "プラネットエンターテイメント",
+          "count": 1,
+          "total_count": 6
+        },
+        {
+          "name": "补番",
+          "count": 1,
+          "total_count": 10592
+        },
+        {
+          "name": "萝卜",
+          "count": 1,
+          "total_count": 53292
+        },
+        {
+          "name": "半年番",
+          "count": 1,
+          "total_count": 4447
+        },
+        {
+          "name": "2006.10",
+          "count": 1,
+          "total_count": 24
+        },
+        {
+          "name": "动画",
+          "count": 1,
+          "total_count": 36325
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "银河铁道物语II 永远的分歧点"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "THE GALAXY RAILWAYS Season 2"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "24+2"
+        },
+        {
+          "key": "放送开始",
+          "value": "2006年10月4日"
+        },
+        {
+          "key": "放送星期",
+          "value": "星期三"
+        },
+        {
+          "key": "播放结束",
+          "value": "2007年3月28日"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 40,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 2,
+          "4": 0,
+          "5": 4,
+          "6": 10,
+          "7": 12,
+          "8": 6,
+          "9": 3,
+          "10": 3
+        },
+        "score": 6.9
+      },
+      "collection": {
+        "on_hold": 13,
+        "dropped": 11,
+        "wish": 123,
+        "collect": 67,
+        "doing": 5
+      },
+      "id": 12785,
+      "eps": 24,
+      "total_episodes": 26,
+      "meta_tags": [
+        "TV",
+        "日本"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "poolKey": "2020-now",
+    "poolLabel": "2020 年至今",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2022-01-14",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/07/f8/566067_379N9.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/07/f8/566067_379N9.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/07/f8/566067_379N9.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/07/f8/566067_379N9.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/07/f8/566067_379N9.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/07/f8/566067_379N9.jpg",
+      "summary": "围裙妈妈忙于新工作后，小头爸爸为了分担家务压力，带回了一位新家庭成员“蛋宝”——人工智能机器人，它在围裙妈妈不在的时候解决了很多家务问题。",
+      "name": "新大头儿子和小头爸爸 智能小当家",
+      "name_cn": "新大头儿子和小头爸爸 智能小当家",
+      "tags": [
+        {
+          "name": "中国",
+          "count": 2,
+          "total_count": 33259
+        },
+        {
+          "name": "动画片",
+          "count": 1,
+          "total_count": 1538
+        },
+        {
+          "name": "TV",
+          "count": 1,
+          "total_count": 1456452
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "新大头儿子和小头爸爸 智能小当家"
+        },
+        {
+          "key": "话数",
+          "value": "100"
+        },
+        {
+          "key": "放送开始",
+          "value": "2022年1月14日"
+        },
+        {
+          "key": "导演",
+          "value": "张帆"
+        },
+        {
+          "key": "製作",
+          "value": "央视动漫集团；总出品人：薛继军；出品人：曹毅"
+        },
+        {
+          "key": "企画",
+          "value": "总策划：唐世鼎、徐彬；策划：郑漠、马知渊"
+        },
+        {
+          "key": "监制",
+          "value": "总监制：蔡志军；蔡启华、詹俊飞、曾伟京、方凌、王坚、胡锦帆，蔡志军（总监制）"
+        },
+        {
+          "key": "监修",
+          "value": "艺术顾问：崔世昱"
+        },
+        {
+          "key": "美术监督",
+          "value": "艺术指导：陈家奇"
+        },
+        {
+          "key": "制片人",
+          "value": "方凌、王坚"
+        },
+        {
+          "key": "总导演",
+          "value": "魏星、邵建明"
+        },
+        {
+          "key": "美术设计",
+          "value": "魏星、邵建明、任萌"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 0,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 0
+      },
+      "collection": {
+        "on_hold": 1,
+        "dropped": 3,
+        "wish": 0,
+        "collect": 2,
+        "doing": 0
+      },
+      "id": 566067,
+      "eps": 100,
+      "total_episodes": 52,
+      "meta_tags": [
+        "TV",
+        "中国"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2017-04-06",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/3a/ce/132734_CcMW0.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/3a/ce/132734_CcMW0.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/3a/ce/132734_CcMW0.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/3a/ce/132734_CcMW0.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/3a/ce/132734_CcMW0.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/3a/ce/132734_CcMW0.jpg",
+      "summary": "御宅族高中生“安艺伦也”，某天在樱花飞舞的坂道上遇见了，不起眼的普通少女兼同班同学“加藤惠”。\r\n想要以惠为主要女主角制作Galgame的伦也，邀请了金发青梅竹马“泽村·斯宾塞·英梨梨”担当原画，年级第一的优等生前辈“霞之丘诗羽”担当剧本，并成立了同人社团“blessing software”。之后堂姐“冰堂美智留”也作为音乐担当加入。\r\n通过努力，他们的Galgame终于完成了一条路线。\r\n两个月后就将面临冬comi的伦也他们，究竟能否顺利完成游戏呢？\r\n正统的青春涂鸦，再一次在这里开幕——。",
+      "name": "冴えない彼女の育てかた ♭",
+      "name_cn": "路人女主的养成方法 ♭",
+      "tags": [
+        {
+          "name": "A-1Pictures",
+          "count": 2914,
+          "total_count": 149011
+        },
+        {
+          "name": "轻小说改",
+          "count": 2719,
+          "total_count": 513287
+        },
+        {
+          "name": "后宫",
+          "count": 2173,
+          "total_count": 314240
+        },
+        {
+          "name": "恋爱",
+          "count": 2142,
+          "total_count": 589876
+        },
+        {
+          "name": "2017年4月",
+          "count": 1877,
+          "total_count": 26094
+        },
+        {
+          "name": "丸户史明",
+          "count": 1796,
+          "total_count": 7572
+        },
+        {
+          "name": "TV",
+          "count": 1519,
+          "total_count": 1458653
+        },
+        {
+          "name": "路人女主的养成方法",
+          "count": 1508,
+          "total_count": 5403
+        },
+        {
+          "name": "党争",
+          "count": 1167,
+          "total_count": 16204
+        },
+        {
+          "name": "2017",
+          "count": 782,
+          "total_count": 73208
+        },
+        {
+          "name": "轻改",
+          "count": 715,
+          "total_count": 157276
+        },
+        {
+          "name": "校园",
+          "count": 712,
+          "total_count": 476617
+        },
+        {
+          "name": "深崎暮人",
+          "count": 657,
+          "total_count": 2771
+        },
+        {
+          "name": "小说改",
+          "count": 351,
+          "total_count": 170507
+        },
+        {
+          "name": "日本",
+          "count": 218,
+          "total_count": 321287
+        },
+        {
+          "name": "noitaminA",
+          "count": 149,
+          "total_count": 17349
+        },
+        {
+          "name": "日常",
+          "count": 134,
+          "total_count": 420396
+        },
+        {
+          "name": "路人女主",
+          "count": 101,
+          "total_count": 117
+        },
+        {
+          "name": "搞笑",
+          "count": 76,
+          "total_count": 663495
+        },
+        {
+          "name": "青春",
+          "count": 75,
+          "total_count": 111353
+        },
+        {
+          "name": "龟井干太",
+          "count": 66,
+          "total_count": 443
+        },
+        {
+          "name": "续作",
+          "count": 62,
+          "total_count": 48982
+        },
+        {
+          "name": "亀井幹太",
+          "count": 54,
+          "total_count": 358
+        },
+        {
+          "name": "2017年",
+          "count": 40,
+          "total_count": 4452
+        },
+        {
+          "name": "丸戸史明",
+          "count": 31,
+          "total_count": 2115
+        },
+        {
+          "name": "松冈祯丞",
+          "count": 26,
+          "total_count": 3974
+        },
+        {
+          "name": "A-1_Pictures",
+          "count": 24,
+          "total_count": 1524
+        },
+        {
+          "name": "加藤惠",
+          "count": 24,
+          "total_count": 72
+        },
+        {
+          "name": "茅野爱衣",
+          "count": 22,
+          "total_count": 4176
+        },
+        {
+          "name": "大西沙织",
+          "count": 13,
+          "total_count": 259
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "路人女主的养成方法 ♭"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "Saenai Heroine no Sodatekata Flat"
+            },
+            {
+              "v": "Saekano: How to Raise a Boring Girlfriend Flat"
+            },
+            {
+              "v": "冴えない彼女の育てかた フラット"
+            },
+            {
+              "v": "路人女主的养成方法 第二季"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "12"
+        },
+        {
+          "key": "放送开始",
+          "value": "2017年4月6日"
+        },
+        {
+          "key": "放送星期",
+          "value": "星期四"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://www.saenai.tv/"
+        },
+        {
+          "key": "播放电视台",
+          "value": "フジテレビ"
+        },
+        {
+          "key": "其他电视台",
+          "value": "めんこいテレビ / 仙台放送 / 秋田テレビ / さくらんぼテレビ / 福島テレビ / 東海テレビ / テレビ静岡 / 関西テレビ / テレビ西日本 / サガテレビ / テレビ熊本 / 鹿児島テレビ"
+        },
+        {
+          "key": "播放结束",
+          "value": "2017年6月22日"
+        },
+        {
+          "key": "导演",
+          "value": "亀井幹太"
+        },
+        {
+          "key": "Copyright",
+          "value": "©2017 丸戸史明・深崎暮人・KADOKAWA ファンタジア文庫刊／冴えない♭な製作委員会"
+        },
+        {
+          "key": "原作",
+          "value": "丸戸史明（ファンタジア文庫／株式会社KADOKAWA）"
+        },
+        {
+          "key": "总作画监督",
+          "value": "高瀬智章・栗原優・福地友樹"
+        },
+        {
+          "key": "美术监督",
+          "value": "吾田愛美"
+        },
+        {
+          "key": "剪辑",
+          "value": "齋藤朱里"
+        },
+        {
+          "key": "人物设定",
+          "value": "高瀬智章"
+        },
+        {
+          "key": "製作",
+          "value": "冴えない♭な製作委員会（Aniplex、フジテレビ、KADOKAWA、関西テレビ放送、電通、Good Smile Company、コスパ）；岩上敦宏、清水賢治(フジテレビ)、三坂泰二、岡田美穂、石川豊、安藝貴範、松永芳幸"
+        },
+        {
+          "key": "总制片人",
+          "value": "三宅将典、柏田真一郎、森彬俊(フジテレビ)；概括：松﨑容子(フジテレビ)"
+        },
+        {
+          "key": "企画",
+          "value": "落越友則"
+        },
+        {
+          "key": "制片人",
+          "value": "神宮司学、森井巧"
+        },
+        {
+          "key": "OP・ED 分镜",
+          "value": "石浜真史(OP) / 瀬川真矢(ED)"
+        },
+        {
+          "key": "演出",
+          "value": "川越崇弘(ED演出)"
+        },
+        {
+          "key": "美术板",
+          "value": "日下部夏月"
+        },
+        {
+          "key": "3DCG 导演",
+          "value": "工藤菜央"
+        },
+        {
+          "key": "音乐制作人",
+          "value": "佐野弘明、舩橋宗寛"
+        },
+        {
+          "key": "制作统括",
+          "value": "清水博之、清水暁"
+        },
+        {
+          "key": "录音",
+          "value": "加藤紀子；录音工作室：スワラ・プロ"
+        },
+        {
+          "key": "录音助理",
+          "value": "服部稜"
+        }
+      ],
+      "rating": {
+        "rank": 1353,
+        "total": 15788,
+        "count": {
+          "1": 35,
+          "2": 20,
+          "3": 42,
+          "4": 122,
+          "5": 410,
+          "6": 2035,
+          "7": 6379,
+          "8": 5174,
+          "9": 998,
+          "10": 573
+        },
+        "score": 7.3
+      },
+      "collection": {
+        "on_hold": 962,
+        "dropped": 426,
+        "wish": 2914,
+        "collect": 28474,
+        "doing": 1277
+      },
+      "id": 132734,
+      "eps": 12,
+      "total_episodes": 12,
+      "meta_tags": [
+        "后宫",
+        "TV",
+        "恋爱",
+        "日本",
+        "小说改"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2001-08-06",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/08/52/10745_71kKe.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/08/52/10745_71kKe.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/08/52/10745_71kKe.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/08/52/10745_71kKe.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/08/52/10745_71kKe.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/08/52/10745_71kKe.jpg",
+      "summary": "　　叶峰和楚天歌是南华高中的两位超级帅哥，他们的英俊潇洒不相上下，对音乐的热爱难分伯仲，甚至连女生中的“楚迷”和“叶迷”也势均力敌、旗鼓相当。可是，不论在校内还是校外，他们俩永远处于势同水火的局面，永远想证明自己比对方更出色。因为他们都是心比天高的男孩，更因为他们遭遇了绝对精彩的女孩。\r\n　　组建乐队一波三折，几起几落，想要成功必定要付出成倍的努力，最优秀的男孩凑到一起并不意味着最优秀的乐队从此搞定。叶峰要玩自己的音乐，楚天歌要让“HAPPY女生”乐队的灵魂人物麦云洁另眼相看，盖世爱要出风头，石小松要当一流鼓手，四个男孩还不懂团结的意义，理所当然闹了好多笑话，吃了好多苦头。\r\n　　无论在音乐方面、情感方面，还是人际关系方面，少年们都要寻找突破口，杀出重围，实现自我。他们身上拥有精英少年的潜质，但是单打独斗都不能做到完美，唯有取长补短，精诚合作才是正途。乐队成员们在逆境中体会真诚，感受激情，原来玩音乐不是仅仅为了满足自己，回荡在校园里的歌声是所有同龄人的心声。\r\n\r\n　　这是我们的舞台\r\n　　这是我们青春的舞台\r\n　　这是我们青春飞旋的舞台\r\n　　在这里——我们展现真实的声音和自我\r\n　　请为我们注目\r\n　　请为我们聆听\r\n　　请为我们的年轻喝彩\r\n\r\n配音演员: 配音导演 ：王慧坚\r\n楚天歌—张程\r\n叶峰 —叶琪山\r\n丛容—李晔\r\n麦云洁—沈蕾\r\n盖世爱—孙晔\r\nCookie—沈达威\r\n朱丽丽—冯骏骅\r\n梅君严—陶海\r\n冷老师—张惠\r\n其他配音演员 ：徐桦燕\r\n李祎\r\n邬晓嫣",
+      "name": "我为歌狂",
+      "name_cn": "我为歌狂",
+      "tags": [
+        {
+          "name": "国产",
+          "count": 359,
+          "total_count": 165791
+        },
+        {
+          "name": "童年",
+          "count": 237,
+          "total_count": 95460
+        },
+        {
+          "name": "国产神作",
+          "count": 124,
+          "total_count": 323
+        },
+        {
+          "name": "童年啊",
+          "count": 107,
+          "total_count": 210
+        },
+        {
+          "name": "校园",
+          "count": 100,
+          "total_count": 476704
+        },
+        {
+          "name": "TV",
+          "count": 92,
+          "total_count": 1458795
+        },
+        {
+          "name": "胡彦斌",
+          "count": 71,
+          "total_count": 74
+        },
+        {
+          "name": "2001",
+          "count": 65,
+          "total_count": 16077
+        },
+        {
+          "name": "音乐",
+          "count": 63,
+          "total_count": 106607
+        },
+        {
+          "name": "我为歌狂",
+          "count": 58,
+          "total_count": 58
+        },
+        {
+          "name": "歌还不错",
+          "count": 49,
+          "total_count": 51
+        },
+        {
+          "name": "爱情",
+          "count": 34,
+          "total_count": 13778
+        },
+        {
+          "name": "国产动画",
+          "count": 32,
+          "total_count": 6049
+        },
+        {
+          "name": "乐队",
+          "count": 28,
+          "total_count": 24170
+        },
+        {
+          "name": "原创",
+          "count": 22,
+          "total_count": 641344
+        },
+        {
+          "name": "2004",
+          "count": 21,
+          "total_count": 24704
+        },
+        {
+          "name": "上海美术电影制片厂",
+          "count": 18,
+          "total_count": 10758
+        },
+        {
+          "name": "中国",
+          "count": 12,
+          "total_count": 33323
+        },
+        {
+          "name": "我为赤佬狂",
+          "count": 9,
+          "total_count": 9
+        },
+        {
+          "name": "恋爱",
+          "count": 7,
+          "total_count": 589993
+        },
+        {
+          "name": "青春",
+          "count": 7,
+          "total_count": 111361
+        },
+        {
+          "name": "国漫",
+          "count": 6,
+          "total_count": 17220
+        },
+        {
+          "name": "2001年",
+          "count": 6,
+          "total_count": 841
+        },
+        {
+          "name": "动画",
+          "count": 5,
+          "total_count": 36418
+        },
+        {
+          "name": "经典",
+          "count": 4,
+          "total_count": 23408
+        },
+        {
+          "name": "喜剧",
+          "count": 3,
+          "total_count": 41474
+        },
+        {
+          "name": "胡依红",
+          "count": 3,
+          "total_count": 8
+        },
+        {
+          "name": "TVA",
+          "count": 3,
+          "total_count": 16458
+        },
+        {
+          "name": "中国动画",
+          "count": 3,
+          "total_count": 2230
+        },
+        {
+          "name": "2001年8月",
+          "count": 3,
+          "total_count": 22
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "我为歌狂"
+        },
+        {
+          "key": "话数",
+          "value": "52"
+        },
+        {
+          "key": "放送开始",
+          "value": "2001年8月6日"
+        },
+        {
+          "key": "播放电视台",
+          "value": "上海电视台"
+        },
+        {
+          "key": "导演",
+          "value": "胡依红"
+        },
+        {
+          "key": "音乐",
+          "value": "作曲：彭程"
+        },
+        {
+          "key": "製作",
+          "value": "出品人：朱咏雷、金国平"
+        },
+        {
+          "key": "企画",
+          "value": "策划：胡依红、袁峰"
+        },
+        {
+          "key": "脚本",
+          "value": "向华、解嬿嬿、曾炜"
+        },
+        {
+          "key": "人物设定",
+          "value": "陈淑君"
+        },
+        {
+          "key": "美术设计",
+          "value": "背景设计：李健"
+        },
+        {
+          "key": "分镜",
+          "value": "台本：倪明、胡锦平、喻颖、周伟江、庆小松、陈烨"
+        },
+        {
+          "key": "演出",
+          "value": "执行导演：张斌、吕和争、童诚、许晓青、张铮、钱金平、陈玉清"
+        },
+        {
+          "key": "原画",
+          "value": "陈彤、王昕、蒋析武[蒋圻武]、朱敏恺、张铮、许晓青、周磊、童诚、李福明、陈琳嘉、汤晓峰、徐海、徐芸、张小莉、王国松、张曼倩、翁朝辉、喻颖、谈鸣、孙武、沈威尔、陆靖"
+        },
+        {
+          "key": "补间动画",
+          "value": "赵斌、管颖华、曹青青、杨维晴、无伟、余青、陈伟、夏怡、求威、范建、江晓晓、华慧娟、赵磊、李敏、彭冲、单海洋、陈宇、赵晓春、陈洁、袁景、袁圆、赵兵、吴建兵、吕玲、吴韧、姚杰、徐明、许俊超、方渊文"
+        },
+        {
+          "key": "背景美术",
+          "value": "陈根长、曾斗斗、杜廷伟、简波、于志承、李健、王海霞、李文艳、余志成、马云中、陈小涵、王雪梅、钟湘"
+        },
+        {
+          "key": "电脑制作",
+          "value": "魏远、付其强、顾红、李莺、沈剑峰、夏丽娟、陈春梅、顾秋英、周燊、葛成慧、于爱蓉、余辉、范兆娟、黄兰英、奚坚雯、乔彩霞、生长霞、陈斯亮"
+        },
+        {
+          "key": "副导演",
+          "value": "导演助理：王慧坚"
+        },
+        {
+          "key": "录音",
+          "value": "蔡军、虞妙英"
+        },
+        {
+          "key": "混录",
+          "value": "陆晓幸"
+        },
+        {
+          "key": "剪辑",
+          "value": "强小柏、龚黎民"
+        },
+        {
+          "key": "效果",
+          "value": "白伟民"
+        },
+        {
+          "key": "音乐编辑",
+          "value": "王慧坚"
+        },
+        {
+          "key": "音乐监督",
+          "value": "音乐总监：金复载"
+        },
+        {
+          "key": "音乐统筹",
+          "value": "杨圣良"
+        },
+        {
+          "key": "配音监督",
+          "value": "王慧坚"
+        },
+        {
+          "key": "主要配音演员",
+          "value": "张程、叶琪山、李晔、沈蕾、冯骏骅、孙晔、陶海、张惠、徐桦燕、沈达威、李炜、邬晓嫣"
+        },
+        {
+          "key": "剧务",
+          "value": "刘春华"
+        },
+        {
+          "key": "制片",
+          "value": "袁峰"
+        },
+        {
+          "key": "制片主任",
+          "value": "袁峰、程立军"
+        },
+        {
+          "key": "统筹",
+          "value": "朱疏平、吴孝明"
+        },
+        {
+          "key": "监制",
+          "value": "陈海、陈桂宝"
+        },
+        {
+          "key": "动画制作",
+          "value": "摄制：上海美术电影制片厂、上海电视台"
+        },
+        {
+          "key": "主题歌作词",
+          "value": "曹峻"
+        },
+        {
+          "key": "主题歌演出",
+          "value": "胡彦斌&灵感乐队"
+        }
+      ],
+      "rating": {
+        "rank": 3125,
+        "total": 1095,
+        "count": {
+          "1": 7,
+          "2": 4,
+          "3": 10,
+          "4": 24,
+          "5": 60,
+          "6": 259,
+          "7": 429,
+          "8": 214,
+          "9": 58,
+          "10": 30
+        },
+        "score": 6.9
+      },
+      "collection": {
+        "on_hold": 75,
+        "dropped": 72,
+        "wish": 139,
+        "collect": 1745,
+        "doing": 32
+      },
+      "id": 10745,
+      "eps": 52,
+      "total_episodes": 52,
+      "meta_tags": [
+        "校园",
+        "TV",
+        "原创",
+        "中国"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2001-08-10",
+      "platform": "OVA",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/7e/33/5016_tgQvt.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/7e/33/5016_tgQvt.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/7e/33/5016_tgQvt.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/7e/33/5016_tgQvt.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/7e/33/5016_tgQvt.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/7e/33/5016_tgQvt.jpg",
+      "summary": "全年齢版はキャラクター設定や背景設定などが原作と全く異なっており、全巻を貫くシナリオも原作とは全く異なった展開となっている。",
+      "name": "ONE～輝く季節へ～",
+      "name_cn": "ONE～辉之季节～",
+      "tags": [
+        {
+          "name": "OVA",
+          "count": 134,
+          "total_count": 374691
+        },
+        {
+          "name": "key",
+          "count": 113,
+          "total_count": 47664
+        },
+        {
+          "name": "2001",
+          "count": 74,
+          "total_count": 16077
+        },
+        {
+          "name": "ONE～輝く季節へ～",
+          "count": 72,
+          "total_count": 134
+        },
+        {
+          "name": "GAL改",
+          "count": 69,
+          "total_count": 80199
+        },
+        {
+          "name": "游戏改",
+          "count": 48,
+          "total_count": 168294
+        },
+        {
+          "name": "里番",
+          "count": 38,
+          "total_count": 321346
+        },
+        {
+          "name": "Arms",
+          "count": 37,
+          "total_count": 3711
+        },
+        {
+          "name": "补番",
+          "count": 26,
+          "total_count": 10614
+        },
+        {
+          "name": "泣系gal",
+          "count": 22,
+          "total_count": 22
+        },
+        {
+          "name": "治愈",
+          "count": 19,
+          "total_count": 310818
+        },
+        {
+          "name": "ONE",
+          "count": 16,
+          "total_count": 2986
+        },
+        {
+          "name": "Key最初作品",
+          "count": 15,
+          "total_count": 15
+        },
+        {
+          "name": "key之秋",
+          "count": 13,
+          "total_count": 13
+        },
+        {
+          "name": "恋爱",
+          "count": 11,
+          "total_count": 589798
+        },
+        {
+          "name": "影山楙倫",
+          "count": 6,
+          "total_count": 87
+        },
+        {
+          "name": "2001年8月",
+          "count": 5,
+          "total_count": 22
+        },
+        {
+          "name": "2001年",
+          "count": 4,
+          "total_count": 841
+        },
+        {
+          "name": "TripleX",
+          "count": 4,
+          "total_count": 30
+        },
+        {
+          "name": "杜野幼青",
+          "count": 4,
+          "total_count": 9
+        },
+        {
+          "name": "日本",
+          "count": 4,
+          "total_count": 321175
+        },
+        {
+          "name": "Triple_X",
+          "count": 3,
+          "total_count": 5
+        },
+        {
+          "name": "日本动画",
+          "count": 3,
+          "total_count": 36283
+        },
+        {
+          "name": "已下载",
+          "count": 3,
+          "total_count": 6991
+        },
+        {
+          "name": "独立ova",
+          "count": 2,
+          "total_count": 3047
+        },
+        {
+          "name": "保志総一朗",
+          "count": 2,
+          "total_count": 459
+        },
+        {
+          "name": "奇幻",
+          "count": 2,
+          "total_count": 498444
+        },
+        {
+          "name": "影山楙伦",
+          "count": 2,
+          "total_count": 21
+        },
+        {
+          "name": "2002",
+          "count": 2,
+          "total_count": 17264
+        },
+        {
+          "name": "川澄绫子",
+          "count": 2,
+          "total_count": 1958
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "ONE～辉之季节～"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "ONE～光辉季节～"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "4"
+        },
+        {
+          "key": "发售日",
+          "value": "2001年8月10日"
+        },
+        {
+          "key": "开始",
+          "value": "2001年8月10日"
+        },
+        {
+          "key": "结束",
+          "value": "2002年5月24日"
+        },
+        {
+          "key": "原作",
+          "value": "tactics"
+        },
+        {
+          "key": "导演",
+          "value": "杜野幼青（影山楙倫）"
+        },
+        {
+          "key": "企画",
+          "value": "なべぞう、小田泰之"
+        },
+        {
+          "key": "脚本",
+          "value": "杜野幼青（影山楙倫）"
+        },
+        {
+          "key": "人物设定",
+          "value": "佐藤淳"
+        },
+        {
+          "key": "作画监督",
+          "value": "柴山知寛"
+        },
+        {
+          "key": "音响监督",
+          "value": "杜野幼青（影山楙倫）"
+        },
+        {
+          "key": "主题歌作词",
+          "value": "並河祥太（OP,ED）/ 岡崎律子（ED）"
+        },
+        {
+          "key": "主题歌作曲",
+          "value": "岡崎律子（OP,ED）"
+        },
+        {
+          "key": "主题歌编曲",
+          "value": "五十嵐洋（OP）/ 道祖尾昌章（OP,ED）/ 高橋一之（ED）/ 岩室晶子（ED）"
+        },
+        {
+          "key": "主题歌演出",
+          "value": "Millio（OP）/ 吉田小百合（ED）/ 寺田はるひ[七緒はるひ]（ED）/ 豊嶋真千子（ED）/ 川澄綾子（ED）"
+        }
+      ],
+      "rating": {
+        "rank": 9449,
+        "total": 382,
+        "count": {
+          "1": 3,
+          "2": 14,
+          "3": 21,
+          "4": 58,
+          "5": 106,
+          "6": 113,
+          "7": 50,
+          "8": 12,
+          "9": 2,
+          "10": 3
+        },
+        "score": 5.3
+      },
+      "collection": {
+        "on_hold": 48,
+        "dropped": 45,
+        "wish": 237,
+        "collect": 628,
+        "doing": 36
+      },
+      "id": 5016,
+      "eps": 4,
+      "total_episodes": 4,
+      "meta_tags": [
+        "OVA",
+        "游戏改"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2006-04-26",
+      "platform": "OVA",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/11/0e/2691_D8V4D.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/11/0e/2691_D8V4D.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/11/0e/2691_D8V4D.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/11/0e/2691_D8V4D.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/11/0e/2691_D8V4D.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/11/0e/2691_D8V4D.jpg",
+      "summary": "《机动战士高达 MS IGLOO 一年战争秘录》是2004年起，在日本松户市万代（Bandai）美术馆所放映的三部《机动战士高达》系列宇宙世纪背景的3DCG影片，以故事／纪录片的形式，描述一年战争中吉恩军兵器开发部门与“第603技术试验部队”所测试的一些“失败品”的故事。此系列在2005年底发售三话DVD，并且再追加企画三部OVA，名为《默示录0079》，描写主角们在大战末期最终的战斗。\r\n\r\n一年战争时期，吉恩公国以MS为首的各种新兵器向地球联邦挑起独立战争，虽然相继投入的各种新型机看来百花齐放，但是其背后却是不为人知的残酷现实。而公国军兵器开发局所属“第603技术实验中队”在战场中进行了各项新兵器的测试，并且看着吉恩从势如破竹到最后的败北，他们最后的战斗命运将会是如何……",
+      "name": "機動戦士ガンダム MS IGLOO 黙示録0079",
+      "name_cn": "机动战士高达 MS IGLOO 默示录0079",
+      "tags": [
+        {
+          "name": "OVA",
+          "count": 195,
+          "total_count": 374883
+        },
+        {
+          "name": "高达",
+          "count": 190,
+          "total_count": 42697
+        },
+        {
+          "name": "SUNRISE",
+          "count": 138,
+          "total_count": 94035
+        },
+        {
+          "name": "2006",
+          "count": 101,
+          "total_count": 35166
+        },
+        {
+          "name": "黙示録0079",
+          "count": 83,
+          "total_count": 83
+        },
+        {
+          "name": "今西隆志",
+          "count": 74,
+          "total_count": 845
+        },
+        {
+          "name": "GUNDAM",
+          "count": 68,
+          "total_count": 12213
+        },
+        {
+          "name": "萝卜",
+          "count": 62,
+          "total_count": 53384
+        },
+        {
+          "name": "原创",
+          "count": 53,
+          "total_count": 641517
+        },
+        {
+          "name": "機動戦士ガンダム",
+          "count": 46,
+          "total_count": 755
+        },
+        {
+          "name": "3D",
+          "count": 36,
+          "total_count": 52301
+        },
+        {
+          "name": "黑历史",
+          "count": 27,
+          "total_count": 549
+        },
+        {
+          "name": "机战",
+          "count": 24,
+          "total_count": 52852
+        },
+        {
+          "name": "科幻",
+          "count": 22,
+          "total_count": 263463
+        },
+        {
+          "name": "日本",
+          "count": 18,
+          "total_count": 322255
+        },
+        {
+          "name": "吉翁还能再战10年！",
+          "count": 15,
+          "total_count": 48
+        },
+        {
+          "name": "黙示録",
+          "count": 11,
+          "total_count": 11
+        },
+        {
+          "name": "战争",
+          "count": 7,
+          "total_count": 22873
+        },
+        {
+          "name": "2006年4月",
+          "count": 6,
+          "total_count": 3767
+        },
+        {
+          "name": "UC",
+          "count": 5,
+          "total_count": 799
+        },
+        {
+          "name": "日本动画",
+          "count": 4,
+          "total_count": 36289
+        },
+        {
+          "name": "动画",
+          "count": 4,
+          "total_count": 36429
+        },
+        {
+          "name": "サンライズ",
+          "count": 4,
+          "total_count": 1576
+        },
+        {
+          "name": "补番",
+          "count": 3,
+          "total_count": 10617
+        },
+        {
+          "name": "2006年",
+          "count": 2,
+          "total_count": 1917
+        },
+        {
+          "name": "默示录",
+          "count": 2,
+          "total_count": 6
+        },
+        {
+          "name": "2000-2009",
+          "count": 2,
+          "total_count": 1262
+        },
+        {
+          "name": "战斗",
+          "count": 2,
+          "total_count": 496542
+        },
+        {
+          "name": "大野木寛",
+          "count": 2,
+          "total_count": 151
+        },
+        {
+          "name": "机器人",
+          "count": 1,
+          "total_count": 3780
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "机动战士高达 MS IGLOO 默示录0079"
+        },
+        {
+          "key": "话数",
+          "value": "3"
+        },
+        {
+          "key": "发售日",
+          "value": "2006年4月26日"
+        },
+        {
+          "key": "开始",
+          "value": "2006年4月26日"
+        },
+        {
+          "key": "结束",
+          "value": "2006年8月25日"
+        },
+        {
+          "key": "原作",
+          "value": "富野由悠季"
+        },
+        {
+          "key": "导演",
+          "value": "今西隆志"
+        },
+        {
+          "key": "企画",
+          "value": "サンライズ"
+        },
+        {
+          "key": "脚本",
+          "value": "大野木寛、大熊朝秀（今西隆志）"
+        },
+        {
+          "key": "机械设定",
+          "value": "大河原邦男"
+        },
+        {
+          "key": "音乐",
+          "value": "大橋恵"
+        },
+        {
+          "key": "製作",
+          "value": "サンライズ 製作协力：ポピー、バンダイビジュアル"
+        },
+        {
+          "key": "制片人",
+          "value": "井上幸一、今西隆志、久保聡"
+        },
+        {
+          "key": "分镜",
+          "value": "今西隆志、カトキハジメ"
+        },
+        {
+          "key": "剪辑",
+          "value": "伊藤潤一、坂本久美子"
+        },
+        {
+          "key": "设定",
+          "value": "出渕裕、カトキハジメ、荒牧伸志、山根公利、藤岡建機"
+        },
+        {
+          "key": "音乐制作",
+          "value": "ビクターエンタテインメント、サンライズ音楽出版（サンライズミュージック）"
+        },
+        {
+          "key": "音乐制作人",
+          "value": "野崎圭一、真野昇"
+        },
+        {
+          "key": "3DCG",
+          "value": "サンライズ、D.I.D.スタジオ、アトリエ· ビトル、ゼネラルアサヒGA Digital Graphics、アイラ·ラボラトリ、RADIX、今村幸也、ハッピープロジェクト、ルーデンス、シリコンスタジオ、CGCG Inc.、CGCGスタジオ、es cg works、 旭プロダクション、デジタルメディアフィクトリー、XAX ENTERTAINMENT、Digit-Kino"
+        },
+        {
+          "key": "设定考证",
+          "value": "永瀬唯"
+        },
+        {
+          "key": "制作进行",
+          "value": "大原昌典、奥村謙介、斎藤夏郎、池本佑樹、金澤俊輔、森正隆"
+        },
+        {
+          "key": "设定制作",
+          "value": "瓶子英波、岩切泰助"
+        },
+        {
+          "key": "设定协力",
+          "value": "岡崎昭也"
+        }
+      ],
+      "rating": {
+        "rank": 3804,
+        "total": 810,
+        "count": {
+          "1": 9,
+          "2": 2,
+          "3": 21,
+          "4": 30,
+          "5": 55,
+          "6": 177,
+          "7": 279,
+          "8": 180,
+          "9": 38,
+          "10": 19
+        },
+        "score": 6.7
+      },
+      "collection": {
+        "on_hold": 33,
+        "dropped": 32,
+        "wish": 255,
+        "collect": 1245,
+        "doing": 23
+      },
+      "id": 2691,
+      "eps": 3,
+      "total_episodes": 3,
+      "meta_tags": [
+        "日本",
+        "OVA",
+        "原创"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2005-01-28",
+      "platform": "OVA",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/c1/17/239948_68EFZ.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/c1/17/239948_68EFZ.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/c1/17/239948_68EFZ.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/c1/17/239948_68EFZ.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/c1/17/239948_68EFZ.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/c1/17/239948_68EFZ.jpg",
+      "summary": "Amazonレビュー\r\n  1998年に放送され、完成度の高さ（と、地上波での不遇な放送のされ方）で話題となり現在も高い人気を誇る、渡辺信一郎監督入魂の傑作アニメーション『カウボーイ・ビバップ』。このDVD+豪華本セットでは、テレビシリーズ全26話と劇場版『天国の扉』の魅力を凝縮。DVDには、名場面と名台詞で綴った約1時間に及ぶ全話ダイジェストや、作中に出てくるアイテムの架空CM、さらにアメリカ向けの告知映像まで収録。同梱の本ではビバップ初心者にもわかりやすい世界観解説、全話+劇場版ストーリー解読、完結から5年が経過した現在だからこそ話せるキャスト・スタッフのコメントなどを盛り込み、公式資料集として本編と並べて所有したい内容となっている。（田中　元）\r\n\r\nレビュー\r\n  監督: 渡辺信一郎 原作: 矢立肇 シリーズ構成: 信本敬子 キャラクターデザイン: 川元利浩 メカニカルデザイン: 山根公利 撮影: 大神陽一 音響: 小林克良 音楽: 菅野よう子 声の出演: 山寺宏一/若本規夫/石塚運昇/多田葵/林原めぐみ\r\n-- 内容（「CDジャーナル」データベースより）",
+      "name": "cowboy bebop Extra Session",
+      "name_cn": "",
+      "tags": [
+        {
+          "name": "2005",
+          "count": 20,
+          "total_count": 24063
+        },
+        {
+          "name": "OVA",
+          "count": 18,
+          "total_count": 375012
+        },
+        {
+          "name": "SUNRISE",
+          "count": 13,
+          "total_count": 94088
+        },
+        {
+          "name": "渡边信一郎",
+          "count": 11,
+          "total_count": 20579
+        },
+        {
+          "name": "星际牛仔",
+          "count": 10,
+          "total_count": 5346
+        },
+        {
+          "name": "渡辺信一郎",
+          "count": 5,
+          "total_count": 2368
+        },
+        {
+          "name": "石塚運昇",
+          "count": 5,
+          "total_count": 49
+        },
+        {
+          "name": "资料集",
+          "count": 4,
+          "total_count": 4
+        },
+        {
+          "name": "旧物",
+          "count": 3,
+          "total_count": 3778
+        },
+        {
+          "name": "山寺宏一",
+          "count": 3,
+          "total_count": 855
+        },
+        {
+          "name": "台词集",
+          "count": 2,
+          "total_count": 2
+        },
+        {
+          "name": "原创",
+          "count": 2,
+          "total_count": 641772
+        },
+        {
+          "name": "信本敬子",
+          "count": 2,
+          "total_count": 346
+        },
+        {
+          "name": "サンライズ",
+          "count": 2,
+          "total_count": 1576
+        },
+        {
+          "name": "总集篇",
+          "count": 1,
+          "total_count": 19344
+        },
+        {
+          "name": "菅野よう子",
+          "count": 1,
+          "total_count": 1981
+        },
+        {
+          "name": "动画",
+          "count": 1,
+          "total_count": 36436
+        },
+        {
+          "name": "林原惠美",
+          "count": 1,
+          "total_count": 682
+        },
+        {
+          "name": "日本动画",
+          "count": 1,
+          "total_count": 36294
+        },
+        {
+          "name": "川元利浩",
+          "count": 1,
+          "total_count": 457
+        },
+        {
+          "name": "林原めぐみ",
+          "count": 1,
+          "total_count": 2368
+        },
+        {
+          "name": "05冬",
+          "count": 1,
+          "total_count": 18
+        },
+        {
+          "name": "5分",
+          "count": 1,
+          "total_count": 1912
+        },
+        {
+          "name": "SF",
+          "count": 1,
+          "total_count": 7306
+        },
+        {
+          "name": "表外",
+          "count": 1,
+          "total_count": 155
+        },
+        {
+          "name": "OVA-01",
+          "count": 1,
+          "total_count": 54
+        }
+      ],
+      "infobox": [
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "カウボーイビバップ Extra Session"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "1"
+        },
+        {
+          "key": "发售日",
+          "value": "2005年1月28日"
+        },
+        {
+          "key": "片长",
+          "value": "90 分"
+        },
+        {
+          "key": "ASIN",
+          "value": "B00068X5IK"
+        },
+        {
+          "key": "发行商",
+          "value": "バンダイビジュアル"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 32,
+        "count": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 3,
+          "6": 6,
+          "7": 16,
+          "8": 3,
+          "9": 1,
+          "10": 2
+        },
+        "score": 6.8
+      },
+      "collection": {
+        "on_hold": 6,
+        "dropped": 7,
+        "wish": 34,
+        "collect": 57,
+        "doing": 5
+      },
+      "id": 239948,
+      "eps": 1,
+      "total_episodes": 1,
+      "meta_tags": [
+        "OVA"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "poolKey": "2010-2014",
+    "poolLabel": "2010–2014",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2014-09-29",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/8f/b9/126513_c8414.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/8f/b9/126513_c8414.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/8f/b9/126513_c8414.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/8f/b9/126513_c8414.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/8f/b9/126513_c8414.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/8f/b9/126513_c8414.jpg",
+      "summary": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
+      "name": "Family Guy (Season 13)",
+      "name_cn": "恶搞之家 第十三季",
+      "tags": [
+        {
+          "name": "欧美",
+          "count": 14,
+          "total_count": 89284
+        },
+        {
+          "name": "恶搞之家",
+          "count": 7,
+          "total_count": 153
+        },
+        {
+          "name": "TV",
+          "count": 7,
+          "total_count": 1457379
+        },
+        {
+          "name": "Seth_MacFarlane",
+          "count": 5,
+          "total_count": 66
+        },
+        {
+          "name": "搞笑",
+          "count": 5,
+          "total_count": 663090
+        },
+        {
+          "name": "2014",
+          "count": 5,
+          "total_count": 72916
+        },
+        {
+          "name": "黑色幽默",
+          "count": 4,
+          "total_count": 563
+        },
+        {
+          "name": "2014年9月",
+          "count": 4,
+          "total_count": 199
+        },
+        {
+          "name": "出生",
+          "count": 4,
+          "total_count": 16
+        },
+        {
+          "name": "血腥",
+          "count": 4,
+          "total_count": 8337
+        },
+        {
+          "name": "恶搞",
+          "count": 1,
+          "total_count": 9691
+        },
+        {
+          "name": "G",
+          "count": 1,
+          "total_count": 419
+        },
+        {
+          "name": "美漫",
+          "count": 1,
+          "total_count": 2136
+        },
+        {
+          "name": "无厘头",
+          "count": 1,
+          "total_count": 1344
+        },
+        {
+          "name": "原创",
+          "count": 1,
+          "total_count": 640898
+        },
+        {
+          "name": "美国动画",
+          "count": 1,
+          "total_count": 2429
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "恶搞之家 第十三季"
+        },
+        {
+          "key": "话数",
+          "value": "18"
+        },
+        {
+          "key": "放送开始",
+          "value": "2014年9月29日"
+        },
+        {
+          "key": "播放电视台",
+          "value": "FOX"
+        },
+        {
+          "key": "播放结束",
+          "value": "2015年5月18日"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 31,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 2,
+          "6": 6,
+          "7": 16,
+          "8": 7,
+          "9": 0,
+          "10": 0
+        },
+        "score": 6.9
+      },
+      "collection": {
+        "on_hold": 6,
+        "dropped": 10,
+        "wish": 29,
+        "collect": 85,
+        "doing": 6
+      },
+      "id": 126513,
+      "eps": 18,
+      "total_episodes": 18,
+      "meta_tags": [
+        "TV",
+        "欧美"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "1998-04-01",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/ff/3c/157209_kMuCy.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/ff/3c/157209_kMuCy.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/ff/3c/157209_kMuCy.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/ff/3c/157209_kMuCy.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/ff/3c/157209_kMuCy.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/ff/3c/157209_kMuCy.jpg",
+      "summary": "車や新幹線などがロボットに変形・合体するヒーローアニメの定番「超生命体トランスフォーマー」シリーズ。その中でも、最も人気が高いと言われるビーストシリーズのセカンドシーズン。前作はアメリカ制作だったが、今回は和製ビーストウォーズで、後に映画にもなった。惑星ガイアに眠るアンゴルモアエネルギーを巡って、正義のサイバトロンと悪のデストロンの戦いがふたたび繰り広げられる。動物形態を取得したサイバトロンに、兵器をスキャンしたデストロンが襲いかかる！",
+      "name": "ビーストウォーズII 超生命体トランスフォーマー",
+      "name_cn": "变形金刚：野兽之战2",
+      "tags": [
+        {
+          "name": "变形金刚",
+          "count": 7,
+          "total_count": 763
+        },
+        {
+          "name": "TV",
+          "count": 7,
+          "total_count": 1456524
+        },
+        {
+          "name": "萝卜",
+          "count": 5,
+          "total_count": 53326
+        },
+        {
+          "name": "童年",
+          "count": 4,
+          "total_count": 95413
+        },
+        {
+          "name": "日本",
+          "count": 3,
+          "total_count": 320440
+        },
+        {
+          "name": "野兽系列",
+          "count": 2,
+          "total_count": 2
+        },
+        {
+          "name": "1998",
+          "count": 2,
+          "total_count": 13553
+        },
+        {
+          "name": "葦プロダクション",
+          "count": 2,
+          "total_count": 236
+        },
+        {
+          "name": "动画",
+          "count": 1,
+          "total_count": 36391
+        },
+        {
+          "name": "苇PRODUCTION",
+          "count": 1,
+          "total_count": 1210
+        },
+        {
+          "name": "欧美",
+          "count": 1,
+          "total_count": 89279
+        },
+        {
+          "name": "机战",
+          "count": 1,
+          "total_count": 52746
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "变形金刚：野兽之战2"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "超级超能勇士"
+            },
+            {
+              "v": "Beast Wars II: Super Lifeform Transformers"
+            },
+            {
+              "v": "Beast Wars Second Chou Seimeitai Transformers"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "43"
+        },
+        {
+          "key": "放送开始",
+          "value": "1998年4月1日"
+        },
+        {
+          "key": "放送星期",
+          "value": "星期三"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://ashipro.jp/tv_series/w033.html"
+        },
+        {
+          "key": "播放电视台",
+          "value": "テレビ東京"
+        },
+        {
+          "key": "播放结束",
+          "value": "1999年1月27日"
+        },
+        {
+          "key": "Copyright",
+          "value": "(C)1998 T.P.C/TOMY/葦プロ/NAS"
+        },
+        {
+          "key": "原作",
+          "value": "今木商事"
+        },
+        {
+          "key": "脚本",
+          "value": "武上純希、大橋志吉、神戸一彦"
+        },
+        {
+          "key": "分镜",
+          "value": "関田修、高山秀樹、山口美浩、小野勝巳、横田和善 、黒田康弘、菊池一仁、岡崎幸男、高遠和茂、祐天寺健 、奥田誠治、御厨恭輔、石崎すすむ、黒田やすひろ、布施木和伸[布施木一喜] 、畠山茂樹"
+        },
+        {
+          "key": "演出",
+          "value": "行田進、高山秀樹、山口美浩、小野勝巳、横田和善、岡崎幸男、山崎良夫、菊池一仁、浜野裕治、牧野滋人、山崎友正、祐天寺健、山内富夫、御厨恭輔、石崎すすむ、糸賀槙太郎、畠山茂樹、金玉零、石原慎二郎、三泥無成 、柳瀬雄之"
+        },
+        {
+          "key": "作画监督",
+          "value": "新井豊、落合正宗、土屋幹夫、木下勇喜[木下ゆうき]、菊池城二 、桜井木ノ実、金大中、布施木和伸[布施木一喜]、棚澤隆、林和男、文弾幻司、井上和男、祝浩司、朴炯仁、村上勉、李鐘玄、牛島勇二、阿部宗孝、金玉零、田中三郎、浅沼昭弘、柳瀬雄之"
+        },
+        {
+          "key": "剪辑助手",
+          "value": "片瀬健太"
+        },
+        {
+          "key": "音效",
+          "value": "野崎博樹"
+        },
+        {
+          "key": "录音",
+          "value": "依田章良"
+        },
+        {
+          "key": "企画",
+          "value": "片岡義朗、佐藤俊彦"
+        },
+        {
+          "key": "制片人",
+          "value": "岩田牧子(テレビ東京)、梅下博文、酒井あきよし"
+        },
+        {
+          "key": "人物设定",
+          "value": "大河広行、やまだたかひろ、小川浩"
+        },
+        {
+          "key": "音乐制作",
+          "value": "日本コロムビアレコード"
+        },
+        {
+          "key": "製作",
+          "value": "テレビ東京、NAS、葦プロダクション"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 14,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 2,
+          "6": 5,
+          "7": 3,
+          "8": 2,
+          "9": 0,
+          "10": 0
+        },
+        "score": 6.1
+      },
+      "collection": {
+        "on_hold": 9,
+        "dropped": 8,
+        "wish": 14,
+        "collect": 33,
+        "doing": 6
+      },
+      "id": 157209,
+      "eps": 43,
+      "total_episodes": 43,
+      "meta_tags": [
+        "TV",
+        "日本"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "1999-01-21",
+      "platform": "OVA",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/3c/c4/28242_IK9UF.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/3c/c4/28242_IK9UF.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/3c/c4/28242_IK9UF.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/3c/c4/28242_IK9UF.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/3c/c4/28242_IK9UF.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/3c/c4/28242_IK9UF.jpg",
+      "summary": "诚龙高中为了迎接50周年校庆而打算举办文化祭。在学生会举行的会议上，戏剧部部长莺谷向学生会会长提出了一个建议。为此会长邀请M的五人到他的私人别墅将以超豪华的大餐招待他们。到了那里，M的五人才知道会长的真正用意。会长想让他们在文化祭上面演出。新井率先拒绝了。结果。。。。。\r\n\r\n被设计的五人。为了摆脱困境答应了会长提出的要求。在文化祭上以女装出演。在风波不断的排练过程中。新井终于忍耐不住爆发了。明天就要公演了。他们能顺利完成演出吗？",
+      "name": "卒業M オレ達のカーニバル",
+      "name_cn": "毕业M",
+      "tags": [
+        {
+          "name": "OVA",
+          "count": 25,
+          "total_count": 375012
+        },
+        {
+          "name": "1999",
+          "count": 8,
+          "total_count": 13865
+        },
+        {
+          "name": "游戏改",
+          "count": 8,
+          "total_count": 168477
+        },
+        {
+          "name": "ArtLand",
+          "count": 7,
+          "total_count": 3369
+        },
+        {
+          "name": "BL",
+          "count": 6,
+          "total_count": 19396
+        },
+        {
+          "name": "草尾毅",
+          "count": 4,
+          "total_count": 1123
+        },
+        {
+          "name": "有栖川ケイ",
+          "count": 2,
+          "total_count": 5
+        },
+        {
+          "name": "亀垣一",
+          "count": 2,
+          "total_count": 111
+        },
+        {
+          "name": "『OVA』",
+          "count": 1,
+          "total_count": 438
+        },
+        {
+          "name": "日本",
+          "count": 1,
+          "total_count": 322511
+        },
+        {
+          "name": "独立ova",
+          "count": 1,
+          "total_count": 3051
+        },
+        {
+          "name": "耽美",
+          "count": 1,
+          "total_count": 10890
+        },
+        {
+          "name": "1990-1999",
+          "count": 1,
+          "total_count": 461
+        },
+        {
+          "name": "日本动画",
+          "count": 1,
+          "total_count": 36294
+        },
+        {
+          "name": "OVA·OAD",
+          "count": 1,
+          "total_count": 483
+        },
+        {
+          "name": "野岛健儿",
+          "count": 1,
+          "total_count": 152
+        },
+        {
+          "name": "90年代",
+          "count": 1,
+          "total_count": 4118
+        },
+        {
+          "name": "旧物",
+          "count": 1,
+          "total_count": 3778
+        },
+        {
+          "name": "緑川光",
+          "count": 1,
+          "total_count": 380
+        },
+        {
+          "name": "1999年",
+          "count": 1,
+          "total_count": 658
+        },
+        {
+          "name": "擦边",
+          "count": 1,
+          "total_count": 100
+        },
+        {
+          "name": "石川英郎",
+          "count": 1,
+          "total_count": 37
+        },
+        {
+          "name": "治愈",
+          "count": 1,
+          "total_count": 311094
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "毕业M"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "Graduation M: Our Carnival"
+            },
+            {
+              "v": "Male Graduation"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "2"
+        },
+        {
+          "key": "发售日",
+          "value": "*"
+        },
+        {
+          "key": "开始",
+          "value": "1999年1月21日"
+        },
+        {
+          "key": "放送开始",
+          "value": "1999年1月21日"
+        },
+        {
+          "key": "播放结束",
+          "value": "1999年4月21日"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 29,
+        "count": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 7,
+          "5": 9,
+          "6": 11,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 0
+        },
+        "score": 5.1
+      },
+      "collection": {
+        "on_hold": 5,
+        "dropped": 11,
+        "wish": 30,
+        "collect": 48,
+        "doing": 1
+      },
+      "id": 28242,
+      "eps": 2,
+      "total_episodes": 2,
+      "meta_tags": [
+        "日本",
+        "OVA",
+        "游戏改"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2016-08-11",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/67/2b/187042_1KkMJ.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/67/2b/187042_1KkMJ.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/67/2b/187042_1KkMJ.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/67/2b/187042_1KkMJ.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/67/2b/187042_1KkMJ.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/67/2b/187042_1KkMJ.jpg",
+      "summary": "",
+      "name": "アルプスの少女ハイジ？ちゃらおんじ",
+      "name_cn": "",
+      "tags": [
+        {
+          "name": "TV",
+          "count": 2,
+          "total_count": 1358060
+        },
+        {
+          "name": "2016年七月番",
+          "count": 1,
+          "total_count": 144
+        },
+        {
+          "name": "2016年8月",
+          "count": 1,
+          "total_count": 1098
+        },
+        {
+          "name": "2016年",
+          "count": 1,
+          "total_count": 4481
+        },
+        {
+          "name": "2016",
+          "count": 1,
+          "total_count": 70088
+        },
+        {
+          "name": "日本",
+          "count": 1,
+          "total_count": 271920
+        },
+        {
+          "name": "空",
+          "count": 1,
+          "total_count": 1458
+        }
+      ],
+      "infobox": [
+        {
+          "key": "话数",
+          "value": "*"
+        },
+        {
+          "key": "放送开始",
+          "value": "2016年8月11日"
+        },
+        {
+          "key": "放送星期",
+          "value": "星期四"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://blog.fujitv.co.jp/hi_poul/E20160712001.html"
+        },
+        {
+          "key": "播放电视台",
+          "value": "フジテレビ"
+        },
+        {
+          "key": "Copyright",
+          "value": "©ZUIYO"
+        },
+        {
+          "key": "原作",
+          "value": "「アルプスの少女ハイジ」（©瑞鷹）"
+        },
+        {
+          "key": "脚本",
+          "value": "佐佐敏行、金栗英彦、星原圭裕、曽田祐司"
+        },
+        {
+          "key": "人物设定",
+          "value": "寄本友輔"
+        },
+        {
+          "key": "演出",
+          "value": "市来満"
+        },
+        {
+          "key": "制片人",
+          "value": "佐佐敏行、金栗英彦"
+        },
+        {
+          "key": "企画协力",
+          "value": "高橋茂美"
+        },
+        {
+          "key": "制作进行",
+          "value": "星原圭裕"
+        },
+        {
+          "key": "动画制作",
+          "value": "曽田祐司"
+        },
+        {
+          "key": "制作协力",
+          "value": "サンクリエート"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 1,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 5
+      },
+      "collection": {
+        "on_hold": 2,
+        "dropped": 7,
+        "wish": 3,
+        "collect": 3,
+        "doing": 0
+      },
+      "id": 187042,
+      "eps": 0,
+      "total_episodes": 0,
+      "meta_tags": [
+        "TV",
+        "日本"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2016-09-15",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/39/ae/192879_9Z991.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/39/ae/192879_9Z991.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/39/ae/192879_9Z991.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/39/ae/192879_9Z991.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/39/ae/192879_9Z991.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/39/ae/192879_9Z991.jpg",
+      "summary": "《零速争霸》是奥飞娱乐历时七年重金打造的全新四驱车动画作品，讲述了王洛奇与罗佩罗是一对默契十足的赛车搭档，为了赢得零速四驱争霸赛和实现梦想，他们驾驶着八个轮子的特殊四驱车，一路穿越丛林、洞穴、峡谷、沙漠和城市，不断克服困难，战胜对手，探索赛车的最高境界——零速的奥秘，努力成为最强赛车手的励志冒险故事……",
+      "name": "零速争霸",
+      "name_cn": "零速争霸",
+      "tags": [
+        {
+          "name": "国产",
+          "count": 3,
+          "total_count": 165980
+        },
+        {
+          "name": "TV",
+          "count": 3,
+          "total_count": 1460189
+        },
+        {
+          "name": "中国",
+          "count": 2,
+          "total_count": 33350
+        },
+        {
+          "name": "2016",
+          "count": 1,
+          "total_count": 72981
+        },
+        {
+          "name": "原创",
+          "count": 1,
+          "total_count": 642019
+        },
+        {
+          "name": "动画",
+          "count": 1,
+          "total_count": 36436
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "零速争霸"
+        },
+        {
+          "key": "话数",
+          "value": "26"
+        },
+        {
+          "key": "放送开始",
+          "value": "2016年9月15日"
+        },
+        {
+          "key": "播放电视台",
+          "value": "嘉佳卡通"
+        },
+        {
+          "key": "製作",
+          "value": "奥飞娱乐；出品人：蔡东青"
+        },
+        {
+          "key": "总制片人",
+          "value": "曹永强"
+        },
+        {
+          "key": "企画",
+          "value": "策划：奥飞文化创意管理中心(奥飞娱乐)"
+        },
+        {
+          "key": "监制",
+          "value": "奥飞文化创意管理中心(奥飞娱乐)"
+        },
+        {
+          "key": "脚本",
+          "value": "王薇、刘月峰"
+        },
+        {
+          "key": "动画制作",
+          "value": "深圳太阳卡通策划设计有限公司、广州奥飞文化传播有限公司(奥飞娱乐) 联合制作"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 5,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 2,
+          "6": 2,
+          "7": 1,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 5.8
+      },
+      "collection": {
+        "on_hold": 2,
+        "dropped": 6,
+        "wish": 1,
+        "collect": 14,
+        "doing": 1
+      },
+      "id": 192879,
+      "eps": 26,
+      "total_episodes": 26,
+      "meta_tags": [
+        "TV",
+        "中国"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "1994-10-21",
+      "platform": "OVA",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/8a/d6/36971_1tQ5o.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+      "summary": "801飞行部队隶属于日本空军自卫队，是一支完全由女性飞行员所组成的飞行预备部队。虽然队中拥有三鹰亚理莎与羽田美树这二位技术高超的飞官，然而801 飞行队一直未受重视，不但生活起居完全与其他部队隔离，上级长官还一直想藉飞行测试找机会裁撤801飞行队。某日，新到任的地勤官石动拓也因蝙蝠的袭击而误闯飞行员宿舍，不慎看到美树与亚理莎的裸体，当场惨遭二人修理。然而，经过一段时间的相处，向来不合的美树与亚理莎终于被石动的善良所感动，坚强外表下的寂寞芳心逐渐撤防，于是二人为了石动展开一场激烈的较劲……",
+      "name": "青空少女隊",
+      "name_cn": "青空少女队",
+      "tags": [
+        {
+          "name": "OVA",
+          "count": 36,
+          "total_count": 373836
+        },
+        {
+          "name": "1994",
+          "count": 14,
+          "total_count": 4354
+        },
+        {
+          "name": "漫画改",
+          "count": 12,
+          "total_count": 897510
+        },
+        {
+          "name": "黑田洋介",
+          "count": 11,
+          "total_count": 4635
+        },
+        {
+          "name": "搞笑",
+          "count": 7,
+          "total_count": 660906
+        },
+        {
+          "name": "独立ova",
+          "count": 7,
+          "total_count": 3040
+        },
+        {
+          "name": "Fantasia",
+          "count": 6,
+          "total_count": 32
+        },
+        {
+          "name": "森山雄治",
+          "count": 5,
+          "total_count": 141
+        },
+        {
+          "name": "旧番",
+          "count": 5,
+          "total_count": 909
+        },
+        {
+          "name": "1994年",
+          "count": 4,
+          "total_count": 231
+        },
+        {
+          "name": "旧物",
+          "count": 3,
+          "total_count": 3750
+        },
+        {
+          "name": "漫改",
+          "count": 3,
+          "total_count": 371847
+        },
+        {
+          "name": "StudioFantasia",
+          "count": 2,
+          "total_count": 463
+        },
+        {
+          "name": "1994年10月",
+          "count": 2,
+          "total_count": 25
+        },
+        {
+          "name": "角色的一瞥",
+          "count": 1,
+          "total_count": 6
+        },
+        {
+          "name": "作畫向",
+          "count": 1,
+          "total_count": 23
+        },
+        {
+          "name": "Studios_Fantasia",
+          "count": 1,
+          "total_count": 9
+        },
+        {
+          "name": "Studio",
+          "count": 1,
+          "total_count": 496
+        },
+        {
+          "name": "スタジオ・ファンタジア",
+          "count": 1,
+          "total_count": 68
+        },
+        {
+          "name": "待补",
+          "count": 1,
+          "total_count": 1124
+        },
+        {
+          "name": "1990-1999",
+          "count": 1,
+          "total_count": 460
+        },
+        {
+          "name": "战斗机",
+          "count": 1,
+          "total_count": 6
+        },
+        {
+          "name": "待下",
+          "count": 1,
+          "total_count": 327
+        },
+        {
+          "name": "‎Studio",
+          "count": 1,
+          "total_count": 4
+        },
+        {
+          "name": "三木真一郎",
+          "count": 1,
+          "total_count": 780
+        },
+        {
+          "name": "日本",
+          "count": 1,
+          "total_count": 319419
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "青空少女队"
+        },
+        {
+          "key": "话数",
+          "value": "7"
+        },
+        {
+          "key": "发售日",
+          "value": "1994年10月21日"
+        },
+        {
+          "key": "开始",
+          "value": "1994年10月21日"
+        },
+        {
+          "key": "结束",
+          "value": "1996年8月21日"
+        },
+        {
+          "key": "原作",
+          "value": "清水としみつ"
+        },
+        {
+          "key": "監督",
+          "value": "もりやまゆうじ"
+        },
+        {
+          "key": "キャラクターデザイン",
+          "value": "もりやまゆうじ"
+        },
+        {
+          "key": "脚本",
+          "value": "藤原征矢、河原祐二[河原ゆうじ]、月村了衛、八木良一、山口宏、黒田洋介"
+        },
+        {
+          "key": "制作",
+          "value": "スタジオファンタジア"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 37,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 11,
+          "6": 13,
+          "7": 5,
+          "8": 3,
+          "9": 0,
+          "10": 0
+        },
+        "score": 5.7
+      },
+      "collection": {
+        "on_hold": 7,
+        "dropped": 10,
+        "wish": 72,
+        "collect": 53,
+        "doing": 10
+      },
+      "id": 36971,
+      "eps": 7,
+      "total_episodes": 7,
+      "meta_tags": [
+        "日本",
+        "OVA",
+        "漫画改"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  }
+]
