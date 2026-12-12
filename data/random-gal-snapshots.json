@@ -1,0 +1,1493 @@
+[
+  {
+    "date": "2026-11-29",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "漆黒に濡れる静寂 ～自殺志願者～",
+      "description": "No one knows the pain of the other people. Such decaying souls gather in the virtual space. One day main character reads a post on the forum \"I hope to find a person to die together\". Protagonist decides to come in contact with such girls and try to use or heal them, depending on situation.\n\n[From [url=https://vndbreview.blogspot.com/2019/07/vn-of-month-march-2004-remember11-age.html]vndbreview[/url]]",
+      "developers": [
+        {
+          "id": "p150",
+          "name": "Haou"
+        }
+      ],
+      "id": "v11190",
+      "image": {
+        "sexual": 0.86,
+        "thumbnail": "https://t.vndb.org/cv.t/23/142023.jpg",
+        "url": "https://t.vndb.org/cv/23/142023.jpg",
+        "violence": 0,
+        "votecount": 7
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2004-03-19",
+      "tags": [
+        {
+          "id": "g23",
+          "name": "Sexual Content",
+          "rating": 2.5
+        },
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2.5
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g341",
+          "name": "Evil Route",
+          "rating": 2
+        },
+        {
+          "id": "g357",
+          "name": "Group Sex of One Male and Several Females",
+          "rating": 1
+        },
+        {
+          "id": "g434",
+          "name": "Harem Ending",
+          "rating": 2
+        },
+        {
+          "id": "g464",
+          "name": "Heroine with Sexual Experience",
+          "rating": 2
+        },
+        {
+          "id": "g497",
+          "name": "Heroine with Psychological Problems",
+          "rating": 3
+        },
+        {
+          "id": "g999",
+          "name": "Suicidal Protagonist",
+          "rating": 3
+        },
+        {
+          "id": "g1676",
+          "name": "Bleep Censor",
+          "rating": 2
+        },
+        {
+          "id": "g2040",
+          "name": "Censored Text",
+          "rating": 2
+        },
+        {
+          "id": "g2837",
+          "name": "Suicide Pact",
+          "rating": 3
+        },
+        {
+          "id": "g3027",
+          "name": "Suicidal Heroine",
+          "rating": 3
+        },
+        {
+          "id": "g3204",
+          "name": "Heroine with Big Breasts",
+          "rating": 2
+        },
+        {
+          "id": "g3415",
+          "name": "Heroine with Small Breasts (Non-Loli)",
+          "rating": 2
+        },
+        {
+          "id": "g214",
+          "name": "Nukige",
+          "rating": 1
+        }
+      ],
+      "title": "Shikkoku ni Nureru Seijaku ~Jisatsu Shigansha~",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "漆黒に濡れる静寂 ～自殺志願者～"
+        }
+      ],
+      "votecount": 4
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": null,
+      "developers": [
+        {
+          "id": "p3974",
+          "name": "OzoneAsterisk"
+        }
+      ],
+      "id": "v38134",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv/90/59090.jpg",
+        "url": "https://t.vndb.org/cv/90/59090.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2007-04-30",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g134",
+          "name": "Female Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g203",
+          "name": "Nameable Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g542",
+          "name": "Otome Game",
+          "rating": 2
+        },
+        {
+          "id": "g883",
+          "name": "Protagonist's Childhood Friend as a Hero",
+          "rating": 2
+        },
+        {
+          "id": "g1434",
+          "name": "Colored Name-tags",
+          "rating": 2
+        },
+        {
+          "id": "g1923",
+          "name": "Friendship Ending",
+          "rating": 2
+        },
+        {
+          "id": "g3607",
+          "name": "Twin Tail Protagonist",
+          "rating": 2
+        }
+      ],
+      "title": "SecretWonderland",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "SecretWonderland"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "poolKey": "2010-2014",
+    "poolLabel": "2010–2014",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "やや置き場がない！",
+      "description": "This is the fandisk to Okiba ga Nai!, with 4 after stories as well as a new story. The giant pure-white robot Velaltoides was returning home from a mission when he was hit by a meteorite and crashed to Earth. Unable to fly, he was stuck in Africa until the repairs are done. In the vast land, even a large robot like him could live comfortably, but he was soon confronted by a major problem: it’s too lonely! \n\n[From [url=http://omochikaeri.wordpress.com/2011/11/01/november-2011-eroge-releases/]Hau~ Omochikaeri![/url]]",
+      "developers": [
+        {
+          "id": "p56",
+          "name": "AKABEiSOFT2"
+        }
+      ],
+      "id": "v7810",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/46/150646.jpg",
+        "url": "https://t.vndb.org/cv/46/150646.jpg",
+        "violence": 0,
+        "votecount": 6
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": 3,
+      "rating": 74.3,
+      "released": "2011-11-25",
+      "tags": [
+        {
+          "id": "g23",
+          "name": "Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 3
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g191",
+          "name": "Heroine with Glasses",
+          "rating": 2
+        },
+        {
+          "id": "g373",
+          "name": "Student Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g875",
+          "name": "Twin Tail Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g1442",
+          "name": "Heroine with Beauty Mark",
+          "rating": 2
+        },
+        {
+          "id": "g2103",
+          "name": "Robots",
+          "rating": 2
+        }
+      ],
+      "title": "Yaya Okiba ga Nai!",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "やや置き場がない！"
+        }
+      ],
+      "votecount": 24
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "ギャルゲーMasque:Rade",
+      "description": null,
+      "developers": [
+        {
+          "id": "p10158",
+          "name": "Cafe302"
+        }
+      ],
+      "id": "v27667",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/91/143491.jpg",
+        "url": "https://t.vndb.org/cv/91/143491.jpg",
+        "violence": 0,
+        "votecount": 8
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2019-12-30",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g3478",
+          "name": "The Idolmaster",
+          "rating": 2
+        },
+        {
+          "id": "g1056",
+          "name": "Fan-fiction",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        }
+      ],
+      "title": "Galge Masque:Rade",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "ギャルゲーMasque:Rade"
+        }
+      ],
+      "votecount": 1
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "poolKey": "2020-now",
+    "poolLabel": "2020 年至今",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "Ever wondered what the side characters get up to in a BL story?\n\nHere's your chance to find out. \n\nWhen a transfer student arrives, Peter recognises the face of his former childhood friend, Danny. Danny brings back painful memories of the past, memories Peter would rather forget, but Danny seems to have other plans. \n\nNo, you don't play as Peter in this game. You don't even play as Danny.  Instead, you play as Peter's friend, Jodeci.\n\nWill you help Peter face his past trauma, or stop Danny from getting too close to hurt Peter again? The choice is yours.\n\n[From [url=https://www.witpopgames.com/im-a-side-character.html]official website[/url]]",
+      "developers": [
+        {
+          "id": "p10661",
+          "name": "WitPOP"
+        }
+      ],
+      "id": "v29526",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv/54/43954.jpg",
+        "url": "https://t.vndb.org/cv/54/43954.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "en",
+        "es"
+      ],
+      "length": 1,
+      "rating": 61.4,
+      "released": "2020-08-31",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g60",
+          "name": "Modern Day Earth",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g142",
+          "name": "Slice of Life Comedy",
+          "rating": 3
+        },
+        {
+          "id": "g203",
+          "name": "Nameable Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g580",
+          "name": "Breaking the Fourth Wall",
+          "rating": 2
+        },
+        {
+          "id": "g728",
+          "name": "Protagonist with a Face",
+          "rating": 2
+        },
+        {
+          "id": "g737",
+          "name": "Side Portraits",
+          "rating": 2
+        },
+        {
+          "id": "g953",
+          "name": "Genre Savvy Protagonist",
+          "rating": 3
+        },
+        {
+          "id": "g1005",
+          "name": "Date Display",
+          "rating": 2
+        },
+        {
+          "id": "g1184",
+          "name": "High School Student Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g1930",
+          "name": "LGBTQ Issues",
+          "rating": 2
+        },
+        {
+          "id": "g2190",
+          "name": "Australia",
+          "rating": 2
+        },
+        {
+          "id": "g2397",
+          "name": "Non-Japanese Voice Acting",
+          "rating": 2
+        },
+        {
+          "id": "g2846",
+          "name": "Yaoi Game Jam",
+          "rating": 2
+        },
+        {
+          "id": "g2002",
+          "name": "Boy x Boy Romance Only",
+          "rating": 3
+        }
+      ],
+      "title": "I'm a SIDE CHARACTER in a BL story!",
+      "titles": [
+        {
+          "lang": "en",
+          "title": "I'm a SIDE CHARACTER in a BL story!"
+        }
+      ],
+      "votecount": 16
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "Locked inside a facility that erases memory, seven people must recover what they've forgotten to earn their freedom. Explore escape-room puzzles, piece together broken relationships, and uncover the truth behind the sins none of them remember committing in this branching path visual novel.\n\n[From [url=https://store.steampowered.com/app/2992510/Reflection_Link/]Steam[/url]]",
+      "developers": [
+        {
+          "id": "p21513",
+          "name": "secretivesheep"
+        }
+      ],
+      "id": "v50274",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/41/121541.jpg",
+        "url": "https://t.vndb.org/cv/41/121541.jpg",
+        "violence": 0,
+        "votecount": 11
+      },
+      "languages": [],
+      "length": null,
+      "rating": null,
+      "released": null,
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g293",
+          "name": "Confinement",
+          "rating": 1.5
+        },
+        {
+          "id": "g792",
+          "name": "Dark Skinned Characters",
+          "rating": 2
+        },
+        {
+          "id": "g1434",
+          "name": "Colored Name-tags",
+          "rating": 1.5
+        },
+        {
+          "id": "g2397",
+          "name": "Non-Japanese Voice Acting",
+          "rating": 1.5
+        },
+        {
+          "id": "g3342",
+          "name": "Death Game",
+          "rating": 3
+        },
+        {
+          "id": "g3736",
+          "name": "Point-and-Click Adventure Game",
+          "rating": 2
+        },
+        {
+          "id": "g152",
+          "name": "Amnesia",
+          "rating": 1
+        },
+        {
+          "id": "g991",
+          "name": "Built-in Walkthrough",
+          "rating": 1
+        },
+        {
+          "id": "g2016",
+          "name": "Achievements",
+          "rating": 1
+        },
+        {
+          "id": "g789",
+          "name": "Thriller",
+          "rating": 1
+        },
+        {
+          "id": "g864",
+          "name": "Puzzle Game",
+          "rating": 1
+        },
+        {
+          "id": "g1236",
+          "name": "Memory Alteration",
+          "rating": 1
+        },
+        {
+          "id": "g1903",
+          "name": "Protagonist with a Sprite",
+          "rating": 1
+        },
+        {
+          "id": "g633",
+          "name": "Other Perspectives",
+          "rating": 1
+        },
+        {
+          "id": "g2271",
+          "name": "Escape Game",
+          "rating": 1
+        },
+        {
+          "id": "g1889",
+          "name": "Character Profiles",
+          "rating": 1
+        }
+      ],
+      "title": "Reflection Link",
+      "titles": [
+        {
+          "lang": "en",
+          "title": "Reflection Link"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "THE推理 〜そして誰もいなくなった〜",
+      "description": "New cases along with a remake of the cases on the older games, now including voice acting.",
+      "developers": [
+        {
+          "id": "p8412",
+          "name": "Tomcat System"
+        }
+      ],
+      "id": "v24330",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv/68/36768.jpg",
+        "url": "https://t.vndb.org/cv/68/36768.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2004-11-11",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g323",
+          "name": "Detective Work",
+          "rating": 2
+        }
+      ],
+      "title": "The Suiri  ~Soshite Dare mo Inakunatta~",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "THE推理 〜そして誰もいなくなった〜"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "きみがすき",
+      "description": null,
+      "developers": [
+        {
+          "id": "p29075",
+          "name": "Lovesugi"
+        }
+      ],
+      "id": "v64273",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/41/131941.jpg",
+        "url": "https://t.vndb.org/cv/41/131941.jpg",
+        "violence": 0,
+        "votecount": 10
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2005-12-29",
+      "tags": [
+        {
+          "id": "g2475",
+          "name": "Gundam",
+          "rating": 2
+        },
+        {
+          "id": "g2002",
+          "name": "Boy x Boy Romance Only",
+          "rating": 2
+        },
+        {
+          "id": "g1056",
+          "name": "Fan-fiction",
+          "rating": 2
+        }
+      ],
+      "title": "Kimi ga Suki",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "きみがすき"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "poolKey": "2010-2014",
+    "poolLabel": "2010–2014",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "星空へ架かる橋AA",
+      "description": "The fandisk for Hoshikaka, containing after stories for the 6 heroines and another stories for new heroine Seira and subchars Senka and Yocchan. The new routes take place one year after Kazuma first came to Yamabiko city. Ui and Hina’s Valentine’s Day routes from the special patch will now be fully voiced, with episodes for other characters coming out too.\n\n[Edited from [url=https://omochikaeri.wordpress.com/2012/04/01/april-2012-eroge-releases/]Hau~ Omochikaeri![/url]]",
+      "developers": [
+        {
+          "id": "p288",
+          "name": "feng"
+        }
+      ],
+      "id": "v8309",
+      "image": {
+        "sexual": 0.07,
+        "thumbnail": "https://t.vndb.org/cv.t/62/93762.jpg",
+        "url": "https://t.vndb.org/cv/62/93762.jpg",
+        "violence": 0,
+        "votecount": 15
+      },
+      "languages": [
+        "ja",
+        "zh-Hans"
+      ],
+      "length": 3,
+      "rating": 72.7,
+      "released": "2012-04-27",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2.33333325386047
+        },
+        {
+          "id": "g48",
+          "name": "High School",
+          "rating": 2
+        },
+        {
+          "id": "g96",
+          "name": "Romance",
+          "rating": 2.25
+        },
+        {
+          "id": "g107",
+          "name": "Kuudere Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g113",
+          "name": "Protagonist's Senpai as a Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g115",
+          "name": "Miko Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g174",
+          "name": "Protagonist's Brother as a Support Character",
+          "rating": 2
+        },
+        {
+          "id": "g176",
+          "name": "Foolish Friend",
+          "rating": 2
+        },
+        {
+          "id": "g190",
+          "name": "Airhead Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g193",
+          "name": "Modern Tsundere Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g194",
+          "name": "Classic Tsundere Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g195",
+          "name": "Deredere Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g465",
+          "name": "Adult Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g533",
+          "name": "Big Breast Sizes Heroine",
+          "rating": 1.64999997615814
+        },
+        {
+          "id": "g578",
+          "name": "Protagonist's Kouhai as a Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g598",
+          "name": "Episodic Story",
+          "rating": 2.33333325386047
+        },
+        {
+          "id": "g602",
+          "name": "Tsundere Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g633",
+          "name": "Other Perspectives",
+          "rating": 2
+        },
+        {
+          "id": "g681",
+          "name": "Energetic Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g728",
+          "name": "Protagonist with a Face",
+          "rating": 2
+        },
+        {
+          "id": "g743",
+          "name": "More Than Seven Heroines",
+          "rating": 2
+        },
+        {
+          "id": "g751",
+          "name": "Boobjob",
+          "rating": 1.20000004768372
+        },
+        {
+          "id": "g802",
+          "name": "Onsen",
+          "rating": 2
+        },
+        {
+          "id": "g894",
+          "name": "Sixty-nine",
+          "rating": 2
+        },
+        {
+          "id": "g904",
+          "name": "Super Deformed CGs",
+          "rating": 2.25
+        },
+        {
+          "id": "g916",
+          "name": "Blowjob",
+          "rating": 1.20000004768372
+        },
+        {
+          "id": "g1229",
+          "name": "Heroine with Kimono",
+          "rating": 2
+        },
+        {
+          "id": "g1297",
+          "name": "Doggy Style",
+          "rating": 2
+        },
+        {
+          "id": "g1320",
+          "name": "Countryside",
+          "rating": 2
+        },
+        {
+          "id": "g1373",
+          "name": "Heroine with a Fang",
+          "rating": 2
+        },
+        {
+          "id": "g1446",
+          "name": "Naked Sprites",
+          "rating": 2
+        },
+        {
+          "id": "g3171",
+          "name": "High School Student Heroine",
+          "rating": 2
+        }
+      ],
+      "title": "Hoshizora e Kakaru Hashi AA",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "星空へ架かる橋AA"
+        },
+        {
+          "lang": "zh-Hans",
+          "title": "架向星空之桥AA"
+        }
+      ],
+      "votecount": 172
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "Psychological thriller set at the Eastern-Front during World War II.\nYou'll be Simon, a young Hungarian man, who's only task is to get home in one piece. You'll face your worst fears and dilemmas in your entire life, and it's up to you, how you solve them. Will you perish...? No... They have something else in mind.\n\n[From [url=http://store.steampowered.com/app/727140/]Steam[/url]]",
+      "developers": [
+        {
+          "id": "p7304",
+          "name": "Attila D."
+        }
+      ],
+      "id": "v22093",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/31/81131.jpg",
+        "url": "https://t.vndb.org/cv/31/81131.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "en"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2017-10-31",
+      "tags": [],
+      "title": "Love All You Have Left",
+      "titles": [
+        {
+          "lang": "en",
+          "title": "Love All You Have Left"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "poolKey": "2020-now",
+    "poolLabel": "2020 年至今",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "目メント",
+      "description": null,
+      "developers": [
+        {
+          "id": "p17701",
+          "name": "Muuponpon"
+        }
+      ],
+      "id": "v61794",
+      "image": {
+        "sexual": 0.08,
+        "thumbnail": "https://t.vndb.org/cv.t/31/123531.jpg",
+        "url": "https://t.vndb.org/cv/31/123531.jpg",
+        "violence": 0,
+        "votecount": 12
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2024-02-29",
+      "tags": [],
+      "title": "Memento",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "目メント"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "You walk through a world full of danger without seeing it, and it will wear you down.\n\nThe twins always make your stomach twist with worry.\n\n[From [url=https://scrawl-24.itch.io/paranoia]Itch.io[/url]]",
+      "developers": [
+        {
+          "id": "p26341",
+          "name": "Scrawl24"
+        }
+      ],
+      "id": "v59552",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/69/117269.jpg",
+        "url": "https://t.vndb.org/cv/69/117269.jpg",
+        "violence": 0,
+        "votecount": 12
+      },
+      "languages": [],
+      "length": null,
+      "rating": null,
+      "released": null,
+      "tags": [
+        {
+          "id": "g324",
+          "name": "Suspense",
+          "rating": 2
+        },
+        {
+          "id": "g96",
+          "name": "Romance",
+          "rating": 2
+        },
+        {
+          "id": "g7",
+          "name": "Horror",
+          "rating": 2
+        },
+        {
+          "id": "g2",
+          "name": "Fantasy",
+          "rating": 2
+        }
+      ],
+      "title": "Paranoia",
+      "titles": [
+        {
+          "lang": "es",
+          "title": "Paranoia"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "Alice wakes up at night after a strange dream to someone talking outside at her balcony, a guy who claims to not be suspicious. He dropped a pocket watch, when she goes to give it back to him, suddenly, she is transported to a different world...",
+      "developers": [
+        {
+          "id": "p17881",
+          "name": "LIMIT"
+        }
+      ],
+      "id": "v43754",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv/36/66236.jpg",
+        "url": "https://t.vndb.org/cv/36/66236.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2004-01-07",
+      "tags": [
+        {
+          "id": "g542",
+          "name": "Otome Game",
+          "rating": 2
+        },
+        {
+          "id": "g963",
+          "name": "Wonderland",
+          "rating": 2
+        }
+      ],
+      "title": "ALICE",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "ALICE"
+        }
+      ],
+      "votecount": 1
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "HoneyComing -ハニーカミング-",
+      "description": "HoneyComing's story revolves around the protagonist [url=/c91025]Ogata Kouichirou[/url], a male first-year high school student who does not have any interest in matters such as love or romance. The high school he is admitted to, named Aikyou Academy, used to be an all-girl school formally named Aikyou Girl's Academy, and still carries a high population of female students. He starts school with his childhood friend [url=/c26780]Kamijou Asahi[/url], his younger step-sister [url=/c26784]Ogata Mio[/url], and best male friend [url=/c45848]Shinozaki Masanori[/url]. Kouichirou eventually meets two more female upperclassmen from the same school named [url=/c26783]Maezono Clarissa Satsuki[/url], and [url=/c26785]Shichiri Yuma[/url], along with a female underclassman from an affiliated school named [url=/c26786]Tagaya Marino[/url]; Kouichirou becomes friends with them. Since the school used to only have female students, there are certain classes oriented towards girls which are still required to take, such as lessons on love and romance.\n\nThese lessons are known as Love-making Lessons, and students at Aikyou are required to take these classes on how to fall in love, and the ways of proper romance techniques. Each lesson, two people (of the opposite sex) pair up to make something, such as a meal for example, and they must form good communication if they intend to pass the test. There are also tests on practical skills which required note taking to later be studied for tests. During these lessons, students from Aikyou, and a nearby affiliated junior-high school, are combined for a total range of six grades from the lowest to the highest. Each time, forty new students from either school are chosen to taken part in a special class for the Love-making Lessons. The students in the special class this year include: Kouichirou, Asahi, Clarissa, Mio, Yuma, Marino, Kaoru, Masanori, and Hiroko. Two teachers are assigned to this class: [url=/c45841]Raidou Ichigo[/url] (who is in charge of the boys), and [url=/c45842]Kurebayashi Tsukasa[/url] (who is in charge of the girls).\n\n[Edited from [url=http://en.wikipedia.org/wiki/Honey_Coming]Wikipedia[/url]]",
+      "developers": [
+        {
+          "id": "p106",
+          "name": "HOOKSOFT"
+        }
+      ],
+      "id": "v180",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/95/97895.jpg",
+        "url": "https://t.vndb.org/cv/95/97895.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": 3,
+      "rating": 76.3,
+      "released": "2007-06-29",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g48",
+          "name": "High School",
+          "rating": 2.25
+        },
+        {
+          "id": "g104",
+          "name": "Comedy",
+          "rating": 2
+        },
+        {
+          "id": "g107",
+          "name": "Kuudere Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g96",
+          "name": "Romance",
+          "rating": 2.75
+        },
+        {
+          "id": "g110",
+          "name": "Imouto-type Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g113",
+          "name": "Protagonist's Senpai as a Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g147",
+          "name": "Drama",
+          "rating": 1
+        },
+        {
+          "id": "g148",
+          "name": "Multiple Endings",
+          "rating": 2
+        },
+        {
+          "id": "g186",
+          "name": "Ojousama Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g193",
+          "name": "Modern Tsundere Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g194",
+          "name": "Classic Tsundere Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g201",
+          "name": "Protagonist's Childhood Friend as a Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g221",
+          "name": "Modern Day Japan",
+          "rating": 2
+        },
+        {
+          "id": "g228",
+          "name": "Protagonist's Non-blood-related Sister as a Heroine",
+          "rating": 2.25
+        },
+        {
+          "id": "g236",
+          "name": "Low Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g300",
+          "name": "Late Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g373",
+          "name": "Student Heroine",
+          "rating": 2.75
+        },
+        {
+          "id": "g502",
+          "name": "Psychological Trauma",
+          "rating": 2
+        },
+        {
+          "id": "g534",
+          "name": "Love Overcomes All",
+          "rating": 2
+        },
+        {
+          "id": "g544",
+          "name": "Student Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g578",
+          "name": "Protagonist's Kouhai as a Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g606",
+          "name": "Branching Plot",
+          "rating": 2
+        },
+        {
+          "id": "g607",
+          "name": "Arrogant Heroine",
+          "rating": 1
+        },
+        {
+          "id": "g633",
+          "name": "Other Perspectives",
+          "rating": 2
+        },
+        {
+          "id": "g719",
+          "name": "Emotionless Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g733",
+          "name": "Defloration",
+          "rating": 2
+        },
+        {
+          "id": "g750",
+          "name": "Footjob",
+          "rating": 1
+        },
+        {
+          "id": "g751",
+          "name": "Boobjob",
+          "rating": 2
+        },
+        {
+          "id": "g756",
+          "name": "Only Virgin Heroines",
+          "rating": 2.75
+        },
+        {
+          "id": "g916",
+          "name": "Blowjob",
+          "rating": 2
+        },
+        {
+          "id": "g917",
+          "name": "Handjob",
+          "rating": 2
+        },
+        {
+          "id": "g1157",
+          "name": "Protagonist's Sister-in-Law as a Heroine",
+          "rating": 0.666666686534882
+        },
+        {
+          "id": "g1168",
+          "name": "Half-Japanese Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g1344",
+          "name": "Poor Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g1478",
+          "name": "Bonus Side Stories",
+          "rating": 2
+        },
+        {
+          "id": "g1715",
+          "name": "Sprite Viewer",
+          "rating": 2
+        },
+        {
+          "id": "g1796",
+          "name": "Bathroom Sex",
+          "rating": 2
+        },
+        {
+          "id": "g3171",
+          "name": "High School Student Heroine",
+          "rating": 3
+        },
+        {
+          "id": "g3172",
+          "name": "Sex with Protagonist Only",
+          "rating": 2
+        },
+        {
+          "id": "g95",
+          "name": "Non-blood-related Brother/Sister Incest",
+          "rating": 3
+        },
+        {
+          "id": "g3203",
+          "name": "Protagonist's Younger Sister as a Heroine",
+          "rating": 2
+        }
+      ],
+      "title": "Honey Coming",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "HoneyComing -ハニーカミング-"
+        }
+      ],
+      "votecount": 79
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "poolKey": "2010-2014",
+    "poolLabel": "2010–2014",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "あの日見た花の名前を僕達はまだ知らない。",
+      "description": "6 girls and boys create a group called 'Super Piece Buster'. They were unseparated until one of them, Honma \"Menma\" Meiko passed away and separated her 5 friends. \n\n10 years later, Menma appears in front of her now grownup friend Yadomi \"Jintan\" Jinta. Menma asks Jintan to fulfill a wish that she can’t remember to move on to the next life. That’s where you come in.\n\nThe PSP game has a branching story and multiple endings made just for the game. On top of the visual novel component, this game has a communication mini-game where you can talk to a 3D model of Menma everyday.\n\n[edited from [url=http://www.siliconera.com/2012/05/02/anohana-the-flower-we-saw-that-day-game-coming-to-psp-with-multiple-endings/]SiliconEra[/url]]",
+      "developers": [
+        {
+          "id": "p2708",
+          "name": "guyzware Inc."
+        }
+      ],
+      "id": "v10109",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/44/91944.jpg",
+        "url": "https://t.vndb.org/cv/44/91944.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "ja",
+        "zh-Hans"
+      ],
+      "length": 3,
+      "rating": 73.7,
+      "released": "2012-08-30",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 3
+        },
+        {
+          "id": "g48",
+          "name": "High School",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g148",
+          "name": "Multiple Endings",
+          "rating": 2
+        },
+        {
+          "id": "g168",
+          "name": "Life and Death Drama",
+          "rating": 2
+        },
+        {
+          "id": "g185",
+          "name": "Ghost Heroine",
+          "rating": 2.5
+        },
+        {
+          "id": "g191",
+          "name": "Heroine with Glasses",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 3
+        },
+        {
+          "id": "g297",
+          "name": "Map Movement",
+          "rating": 2
+        },
+        {
+          "id": "g596",
+          "name": "Nakige",
+          "rating": 3
+        },
+        {
+          "id": "g760",
+          "name": "Summer",
+          "rating": 2.33333325386047
+        },
+        {
+          "id": "g811",
+          "name": "Group of Friends",
+          "rating": 2
+        },
+        {
+          "id": "g875",
+          "name": "Twin Tail Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g3022",
+          "name": "Backlog Jump",
+          "rating": 2
+        },
+        {
+          "id": "g3119",
+          "name": "Based on an Anime",
+          "rating": 3
+        },
+        {
+          "id": "g3212",
+          "name": "Flat Tints Only",
+          "rating": 3
+        }
+      ],
+      "title": "Ano Hi Mita Hana no Namae o Bokutachi wa Mada Shiranai.",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "あの日見た花の名前を僕達はまだ知らない。"
+        }
+      ],
+      "votecount": 16
+    }
+  }
+]
