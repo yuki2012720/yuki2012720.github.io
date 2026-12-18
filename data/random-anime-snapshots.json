@@ -1,0 +1,2236 @@
+[
+  {
+    "date": "2026-12-06",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "1994-10-21",
+      "platform": "OVA",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/8a/d6/36971_1tQ5o.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/8a/d6/36971_1tQ5o.jpg",
+      "summary": "801飞行部队隶属于日本空军自卫队，是一支完全由女性飞行员所组成的飞行预备部队。虽然队中拥有三鹰亚理莎与羽田美树这二位技术高超的飞官，然而801 飞行队一直未受重视，不但生活起居完全与其他部队隔离，上级长官还一直想藉飞行测试找机会裁撤801飞行队。某日，新到任的地勤官石动拓也因蝙蝠的袭击而误闯飞行员宿舍，不慎看到美树与亚理莎的裸体，当场惨遭二人修理。然而，经过一段时间的相处，向来不合的美树与亚理莎终于被石动的善良所感动，坚强外表下的寂寞芳心逐渐撤防，于是二人为了石动展开一场激烈的较劲……",
+      "name": "青空少女隊",
+      "name_cn": "青空少女队",
+      "tags": [
+        {
+          "name": "OVA",
+          "count": 36,
+          "total_count": 373836
+        },
+        {
+          "name": "1994",
+          "count": 14,
+          "total_count": 4354
+        },
+        {
+          "name": "漫画改",
+          "count": 12,
+          "total_count": 897510
+        },
+        {
+          "name": "黑田洋介",
+          "count": 11,
+          "total_count": 4635
+        },
+        {
+          "name": "搞笑",
+          "count": 7,
+          "total_count": 660906
+        },
+        {
+          "name": "独立ova",
+          "count": 7,
+          "total_count": 3040
+        },
+        {
+          "name": "Fantasia",
+          "count": 6,
+          "total_count": 32
+        },
+        {
+          "name": "森山雄治",
+          "count": 5,
+          "total_count": 141
+        },
+        {
+          "name": "旧番",
+          "count": 5,
+          "total_count": 909
+        },
+        {
+          "name": "1994年",
+          "count": 4,
+          "total_count": 231
+        },
+        {
+          "name": "旧物",
+          "count": 3,
+          "total_count": 3750
+        },
+        {
+          "name": "漫改",
+          "count": 3,
+          "total_count": 371847
+        },
+        {
+          "name": "StudioFantasia",
+          "count": 2,
+          "total_count": 463
+        },
+        {
+          "name": "1994年10月",
+          "count": 2,
+          "total_count": 25
+        },
+        {
+          "name": "角色的一瞥",
+          "count": 1,
+          "total_count": 6
+        },
+        {
+          "name": "作畫向",
+          "count": 1,
+          "total_count": 23
+        },
+        {
+          "name": "Studios_Fantasia",
+          "count": 1,
+          "total_count": 9
+        },
+        {
+          "name": "Studio",
+          "count": 1,
+          "total_count": 496
+        },
+        {
+          "name": "スタジオ・ファンタジア",
+          "count": 1,
+          "total_count": 68
+        },
+        {
+          "name": "待补",
+          "count": 1,
+          "total_count": 1124
+        },
+        {
+          "name": "1990-1999",
+          "count": 1,
+          "total_count": 460
+        },
+        {
+          "name": "战斗机",
+          "count": 1,
+          "total_count": 6
+        },
+        {
+          "name": "待下",
+          "count": 1,
+          "total_count": 327
+        },
+        {
+          "name": "‎Studio",
+          "count": 1,
+          "total_count": 4
+        },
+        {
+          "name": "三木真一郎",
+          "count": 1,
+          "total_count": 780
+        },
+        {
+          "name": "日本",
+          "count": 1,
+          "total_count": 319419
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "青空少女队"
+        },
+        {
+          "key": "话数",
+          "value": "7"
+        },
+        {
+          "key": "发售日",
+          "value": "1994年10月21日"
+        },
+        {
+          "key": "开始",
+          "value": "1994年10月21日"
+        },
+        {
+          "key": "结束",
+          "value": "1996年8月21日"
+        },
+        {
+          "key": "原作",
+          "value": "清水としみつ"
+        },
+        {
+          "key": "監督",
+          "value": "もりやまゆうじ"
+        },
+        {
+          "key": "キャラクターデザイン",
+          "value": "もりやまゆうじ"
+        },
+        {
+          "key": "脚本",
+          "value": "藤原征矢、河原祐二[河原ゆうじ]、月村了衛、八木良一、山口宏、黒田洋介"
+        },
+        {
+          "key": "制作",
+          "value": "スタジオファンタジア"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 37,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 11,
+          "6": 13,
+          "7": 5,
+          "8": 3,
+          "9": 0,
+          "10": 0
+        },
+        "score": 5.7
+      },
+      "collection": {
+        "on_hold": 7,
+        "dropped": 10,
+        "wish": 72,
+        "collect": 53,
+        "doing": 10
+      },
+      "id": 36971,
+      "eps": 7,
+      "total_episodes": 7,
+      "meta_tags": [
+        "日本",
+        "OVA",
+        "漫画改"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2018-01-05",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/c9/e8/195747_vYVFV.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/c9/e8/195747_vYVFV.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/c9/e8/195747_vYVFV.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/c9/e8/195747_vYVFV.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/c9/e8/195747_vYVFV.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/c9/e8/195747_vYVFV.jpg",
+      "summary": "",
+      "name": "The Amazing World of Gumball Season 6",
+      "name_cn": "阿甘妙世界 第六季",
+      "tags": [
+        {
+          "name": "欧美",
+          "count": 8,
+          "total_count": 88462
+        },
+        {
+          "name": "TV",
+          "count": 6,
+          "total_count": 1442269
+        },
+        {
+          "name": "美漫画",
+          "count": 4,
+          "total_count": 4
+        },
+        {
+          "name": "搞笑",
+          "count": 4,
+          "total_count": 656225
+        },
+        {
+          "name": "2017",
+          "count": 3,
+          "total_count": 72534
+        },
+        {
+          "name": "CARTOONNETWORK",
+          "count": 3,
+          "total_count": 410
+        },
+        {
+          "name": "美国",
+          "count": 2,
+          "total_count": 27947
+        },
+        {
+          "name": "美漫",
+          "count": 2,
+          "total_count": 2099
+        },
+        {
+          "name": "Cartoon_Network_Studios",
+          "count": 1,
+          "total_count": 173
+        },
+        {
+          "name": "2018",
+          "count": 1,
+          "total_count": 79234
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "阿甘妙世界 第六季"
+        },
+        {
+          "key": "话数",
+          "value": "44"
+        },
+        {
+          "key": "放送开始",
+          "value": "2018年1月5日"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://www.theamazingworldofgumball.com/"
+        },
+        {
+          "key": "播放电视台",
+          "value": "Cartoon Network"
+        },
+        {
+          "key": "播放结束",
+          "value": "2019年6月24日"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 24,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 2,
+          "8": 13,
+          "9": 5,
+          "10": 3
+        },
+        "score": 8.3
+      },
+      "collection": {
+        "on_hold": 2,
+        "dropped": 10,
+        "wish": 16,
+        "collect": 39,
+        "doing": 7
+      },
+      "id": 195747,
+      "eps": 44,
+      "total_episodes": 44,
+      "meta_tags": [
+        "TV",
+        "欧美"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2019-06-14",
+      "platform": "剧场版",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/27/8d/203863_Nhcuh.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/27/8d/203863_Nhcuh.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/27/8d/203863_Nhcuh.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/27/8d/203863_Nhcuh.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/27/8d/203863_Nhcuh.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/27/8d/203863_Nhcuh.jpg",
+      "summary": "覚えていますか？ あの言葉を。\r\n聴こえていますか？ あの歌が。\r\n君と一緒にたどりついた夢の王国ステージで、\r\nST☆RISH、QUARTET NIGHT、HE★VENSの奇跡のライブが、いま始まります！",
+      "name": "劇場版 うたの☆プリンスさまっ♪ マジLOVEキングダム",
+      "name_cn": "剧场版 歌之王子殿下 真爱王国",
+      "tags": [
+        {
+          "name": "剧场版",
+          "count": 25,
+          "total_count": 744400
+        },
+        {
+          "name": "2019",
+          "count": 13,
+          "total_count": 78504
+        },
+        {
+          "name": "乙女向",
+          "count": 12,
+          "total_count": 18236
+        },
+        {
+          "name": "A-1Pictures",
+          "count": 10,
+          "total_count": 149292
+        },
+        {
+          "name": "游戏改",
+          "count": 10,
+          "total_count": 168824
+        },
+        {
+          "name": "偶像",
+          "count": 5,
+          "total_count": 73404
+        },
+        {
+          "name": "乙女",
+          "count": 4,
+          "total_count": 3784
+        },
+        {
+          "name": "歌番",
+          "count": 3,
+          "total_count": 105
+        },
+        {
+          "name": "音乐",
+          "count": 3,
+          "total_count": 107057
+        },
+        {
+          "name": "游戏改编",
+          "count": 3,
+          "total_count": 2187
+        },
+        {
+          "name": "歌之王子殿下",
+          "count": 2,
+          "total_count": 488
+        },
+        {
+          "name": "アニメ映画",
+          "count": 2,
+          "total_count": 2889
+        },
+        {
+          "name": "日本",
+          "count": 2,
+          "total_count": 323317
+        },
+        {
+          "name": "日本动画",
+          "count": 2,
+          "total_count": 36306
+        },
+        {
+          "name": "改编",
+          "count": 2,
+          "total_count": 1189
+        },
+        {
+          "name": "劇場版",
+          "count": 1,
+          "total_count": 4632
+        },
+        {
+          "name": "2019年",
+          "count": 1,
+          "total_count": 3738
+        },
+        {
+          "name": "企业",
+          "count": 1,
+          "total_count": 102
+        },
+        {
+          "name": "2019年7月",
+          "count": 1,
+          "total_count": 21515
+        },
+        {
+          "name": "校园",
+          "count": 1,
+          "total_count": 478382
+        },
+        {
+          "name": "永岡智佳",
+          "count": 1,
+          "total_count": 222
+        },
+        {
+          "name": "寺島拓篤",
+          "count": 1,
+          "total_count": 184
+        },
+        {
+          "name": "古田丈司",
+          "count": 1,
+          "total_count": 248
+        },
+        {
+          "name": "補番",
+          "count": 1,
+          "total_count": 98
+        },
+        {
+          "name": "宫野真守",
+          "count": 1,
+          "total_count": 9316
+        },
+        {
+          "name": "游改",
+          "count": 1,
+          "total_count": 2563
+        },
+        {
+          "name": "动",
+          "count": 1,
+          "total_count": 367
+        },
+        {
+          "name": "歌舞",
+          "count": 1,
+          "total_count": 353
+        },
+        {
+          "name": "影",
+          "count": 1,
+          "total_count": 275
+        },
+        {
+          "name": "鈴村健一",
+          "count": 1,
+          "total_count": 1540
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "剧场版 歌之王子殿下 真爱王国"
+        },
+        {
+          "key": "上映年度",
+          "value": "2019年6月14日"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://utapri-movie.com"
+        },
+        {
+          "key": "Copyright",
+          "value": "©UTA☆PRI-MOVIE PROJECT"
+        },
+        {
+          "key": "原作",
+          "value": "上松範康・ブロッコリー"
+        },
+        {
+          "key": "动画制作",
+          "value": "A-1 Pictures"
+        },
+        {
+          "key": "製作",
+          "value": "うた☆プリ劇場版製作委員会"
+        },
+        {
+          "key": "配給",
+          "value": "松竹"
+        },
+        {
+          "key": "总导演",
+          "value": "古田丈司"
+        },
+        {
+          "key": "导演",
+          "value": "永岡智佳"
+        },
+        {
+          "key": "CG 导演",
+          "value": "中島宏"
+        },
+        {
+          "key": "人物原案",
+          "value": "倉花千夏"
+        },
+        {
+          "key": "人物设定",
+          "value": "藤岡真紀"
+        },
+        {
+          "key": "总作画监督",
+          "value": "藤岡真紀"
+        },
+        {
+          "key": "音乐",
+          "value": "Elements Garden"
+        },
+        {
+          "key": "话数",
+          "value": "1"
+        },
+        {
+          "key": "制作进行",
+          "value": "内堀将太、花形純一、望月貴博、有澤菜月"
+        },
+        {
+          "key": "CG制作进行",
+          "value": "関澤遼"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 39,
+        "count": {
+          "1": 1,
+          "2": 1,
+          "3": 0,
+          "4": 2,
+          "5": 8,
+          "6": 14,
+          "7": 8,
+          "8": 4,
+          "9": 0,
+          "10": 1
+        },
+        "score": 6
+      },
+      "collection": {
+        "on_hold": 4,
+        "dropped": 13,
+        "wish": 50,
+        "collect": 73,
+        "doing": 1
+      },
+      "id": 203863,
+      "eps": 1,
+      "total_episodes": 1,
+      "meta_tags": [
+        "剧场版"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2005-06-22",
+      "platform": "OVA",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/43/28/225655_DdeIW.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/43/28/225655_DdeIW.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/43/28/225655_DdeIW.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/43/28/225655_DdeIW.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/43/28/225655_DdeIW.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/43/28/225655_DdeIW.jpg",
+      "summary": "   アイディアファクトリー10周年プロジェクトとして発売された、プレイステーション2用ソフトの『スペクトラルフォース クロニクル』で使われたアニメムービーを再編集し、新作カットを加えて製作されたOVA作品。物語は楽園ネバーランドを舞台に、ネバーランド大戦と呼ばれる人間と魔族の激闘が描かれている。",
+      "name": "スペクトラルフォース クロニクル ディバージェンス",
+      "name_cn": "鬼魂力量 编年史 分歧点",
+      "tags": [
+        {
+          "name": "OVA",
+          "count": 6,
+          "total_count": 345851
+        },
+        {
+          "name": "2005年6月",
+          "count": 2,
+          "total_count": 25
+        },
+        {
+          "name": "改编",
+          "count": 1,
+          "total_count": 1178
+        },
+        {
+          "name": "2005",
+          "count": 1,
+          "total_count": 22062
+        },
+        {
+          "name": "游戏",
+          "count": 1,
+          "total_count": 6666
+        },
+        {
+          "name": "日本",
+          "count": 1,
+          "total_count": 230126
+        },
+        {
+          "name": "2005年",
+          "count": 1,
+          "total_count": 1212
+        },
+        {
+          "name": "2005年四月番",
+          "count": 1,
+          "total_count": 13
+        },
+        {
+          "name": "游戏改编",
+          "count": 1,
+          "total_count": 2145
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "鬼魂力量 编年史 分歧点"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "Spectral Force Chronicle Divergence"
+            },
+            {
+              "v": "魂之力量 编年史"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "1"
+        },
+        {
+          "key": "发售日",
+          "value": "2005年6月22日"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://www.ideaf.co.jp/force/ova.html"
+        },
+        {
+          "key": "原作",
+          "value": "桑名真吾、日野慎之助"
+        },
+        {
+          "key": "导演",
+          "value": "佐藤嘉晃"
+        },
+        {
+          "key": "人物设定",
+          "value": "中村龍徳"
+        },
+        {
+          "key": "作画监督",
+          "value": "高橋亮"
+        },
+        {
+          "key": "动画制作",
+          "value": "ワオワールド"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 2,
+        "count": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 2.5
+      },
+      "collection": {
+        "on_hold": 1,
+        "dropped": 4,
+        "wish": 6,
+        "collect": 6,
+        "doing": 0
+      },
+      "id": 225655,
+      "eps": 1,
+      "total_episodes": 1,
+      "meta_tags": [
+        "日本",
+        "OVA"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2003-01-01",
+      "platform": "剧场版",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/ad/e5/169133_TEut8.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/ad/e5/169133_TEut8.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/ad/e5/169133_TEut8.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/ad/e5/169133_TEut8.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/ad/e5/169133_TEut8.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/ad/e5/169133_TEut8.jpg",
+      "summary": "俄国退役老将军每晚发恶梦被小鸟报复，因此他出门就打伞，避免灾祸从天而降。事缘1812年的法俄大战，拿破仑率军侵入莫斯科，俄国人坚壁清野，并且在夜晚火烧莫斯科。将军点燃雀鸟引燃全城，鸟儿从此与他势不两立。但将军的命运发生了转变，因为他遇到了一只机灵狗，小狗不但保护它免受鸟儿的侵扰，更表明与小鸟修好才是永久解决烦恼之道。于是狗儿与主人合作，实行解放全城笼中鸟的计划。 \r\n　　获奖情况： 本片曾获得2003年威尼斯电影节“罗塔电影配乐大奖”。",
+      "name": "Le chien, le général et les oiseaux",
+      "name_cn": "狗、将军与鸟",
+      "tags": [
+        {
+          "name": "欧美",
+          "count": 2,
+          "total_count": 75258
+        },
+        {
+          "name": "无",
+          "count": 1,
+          "total_count": 984
+        },
+        {
+          "name": "剧场版",
+          "count": 1,
+          "total_count": 624643
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "狗、将军与鸟"
+        },
+        {
+          "key": "上映年度",
+          "value": "2003"
+        },
+        {
+          "key": "片长",
+          "value": "75分钟"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 0,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 0
+      },
+      "collection": {
+        "on_hold": 0,
+        "dropped": 3,
+        "wish": 4,
+        "collect": 1,
+        "doing": 1
+      },
+      "id": 169133,
+      "eps": 0,
+      "total_episodes": 0,
+      "meta_tags": [
+        "剧场版"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2000-03-24",
+      "platform": "OVA",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/a5/39/227563_494PO.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/a5/39/227563_494PO.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/a5/39/227563_494PO.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/a5/39/227563_494PO.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/a5/39/227563_494PO.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/a5/39/227563_494PO.jpg",
+      "summary": "ある日、ブラック・ジャック邸に戦闘機が突如降り立った。その戦闘機からガガノフと名乗る男が降り、息子を手術してほしいと願い出る。なんとガガノフは、息子を救う為だけにべラド共和国から祖国を捨て逃亡してきたのだった。息子ミゲルの病気は、べラド共和国では治すことが出来ない難病で、ブラック・ジャックもあと１年早ければと頭を悩ませた。「ブラック・ジャック　～おばあちゃん～」：お金にがめつくて、嫁に対して口を開けば「お金をちょうだい」と小遣いをせびってばかりいる老婆。そんなおばあちゃんに息子夫婦はうんざり。そのため家の中は口論が耐えず、やすらかな日常は失われているように見えます。ひょんなことからこの一家と知り合ったブラック・ジャックは、やがてこのおばあちゃんが瀕死の重病にかかった幼い息子を救うため、大金を要求する名医に治療してもらった過去がある、と知るのです。息子の命を救った医者への治療費を彼女は何十年もかかって払い込み続けているのでした。\r\n\r\n秋田書店が2000年３月に発売した、「ブラック・ジャックＢＯＸ」用アイテムの一つとして制作された、オリジナルビデオアニメ。原作の第143話「空からきた子ども」をアニメ化している。のちに「週刊少年チャンピオン」の応募者全員サービスグッズ（非売品）として、ＤＶＤ化された。",
+      "name": "ブラック・ジャック 空からきた子ども",
+      "name_cn": "怪医黑杰克 从天而降的孩子",
+      "tags": [
+        {
+          "name": "OVA",
+          "count": 23,
+          "total_count": 375979
+        },
+        {
+          "name": "2000",
+          "count": 16,
+          "total_count": 11115
+        },
+        {
+          "name": "手冢Production",
+          "count": 9,
+          "total_count": 2281
+        },
+        {
+          "name": "瀬谷新二",
+          "count": 6,
+          "total_count": 7
+        },
+        {
+          "name": "怪医黑杰克",
+          "count": 6,
+          "total_count": 145
+        },
+        {
+          "name": "漫画改",
+          "count": 6,
+          "total_count": 904057
+        },
+        {
+          "name": "治愈",
+          "count": 5,
+          "total_count": 312183
+        },
+        {
+          "name": "怪医",
+          "count": 4,
+          "total_count": 6
+        },
+        {
+          "name": "日本",
+          "count": 3,
+          "total_count": 324363
+        },
+        {
+          "name": "黑杰克",
+          "count": 2,
+          "total_count": 208
+        },
+        {
+          "name": "手塚プロダクション",
+          "count": 2,
+          "total_count": 212
+        },
+        {
+          "name": "OAD",
+          "count": 1,
+          "total_count": 35901
+        },
+        {
+          "name": "手塚治虫",
+          "count": 1,
+          "total_count": 2984
+        },
+        {
+          "name": "童年",
+          "count": 1,
+          "total_count": 95608
+        },
+        {
+          "name": "旧物",
+          "count": 1,
+          "total_count": 3883
+        },
+        {
+          "name": "剧情",
+          "count": 1,
+          "total_count": 16694
+        },
+        {
+          "name": "▷未观赏",
+          "count": 1,
+          "total_count": 129
+        },
+        {
+          "name": "手冢治虫",
+          "count": 1,
+          "total_count": 2862
+        },
+        {
+          "name": "大塚明夫",
+          "count": 1,
+          "total_count": 228
+        },
+        {
+          "name": "动画",
+          "count": 1,
+          "total_count": 36537
+        },
+        {
+          "name": "补番",
+          "count": 1,
+          "total_count": 10633
+        },
+        {
+          "name": "2000年",
+          "count": 1,
+          "total_count": 594
+        },
+        {
+          "name": "补旧番",
+          "count": 1,
+          "total_count": 5370
+        },
+        {
+          "name": "漫改",
+          "count": 1,
+          "total_count": 374556
+        },
+        {
+          "name": "医学",
+          "count": 1,
+          "total_count": 268
+        },
+        {
+          "name": "手塚PRODUCTION",
+          "count": 1,
+          "total_count": 5255
+        },
+        {
+          "name": "奇幻",
+          "count": 1,
+          "total_count": 501983
+        },
+        {
+          "name": "日本动画",
+          "count": 1,
+          "total_count": 36359
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "怪医黑杰克 从天而降的孩子"
+        },
+        {
+          "key": "话数",
+          "value": "1"
+        },
+        {
+          "key": "发售日",
+          "value": "2000年3月24日"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://tezukaosamu.net/jp/anime/120.html"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 37,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 8,
+          "6": 14,
+          "7": 6,
+          "8": 7,
+          "9": 1,
+          "10": 0
+        },
+        "score": 6.4
+      },
+      "collection": {
+        "on_hold": 5,
+        "dropped": 6,
+        "wish": 42,
+        "collect": 79,
+        "doing": 3
+      },
+      "id": 227563,
+      "eps": 1,
+      "total_episodes": 1,
+      "meta_tags": [
+        "日本",
+        "OVA"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2003-02-18",
+      "platform": "其他",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/5c/5b/212172_jp6tH.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/5c/5b/212172_jp6tH.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/5c/5b/212172_jp6tH.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/5c/5b/212172_jp6tH.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/5c/5b/212172_jp6tH.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/5c/5b/212172_jp6tH.jpg",
+      "summary": "",
+      "name": "こまねこはじめのいっぽ",
+      "name_cn": "可玛猫的第一步",
+      "tags": [
+        {
+          "name": "2003",
+          "count": 4,
+          "total_count": 15585
+        },
+        {
+          "name": "其它",
+          "count": 1,
+          "total_count": 906
+        },
+        {
+          "name": "2003年一月番",
+          "count": 1,
+          "total_count": 6
+        },
+        {
+          "name": "2003年2月",
+          "count": 1,
+          "total_count": 33
+        },
+        {
+          "name": "2003年",
+          "count": 1,
+          "total_count": 860
+        },
+        {
+          "name": "短片",
+          "count": 1,
+          "total_count": 91949
+        },
+        {
+          "name": "OVA",
+          "count": 1,
+          "total_count": 338657
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "可玛猫的第一步"
+        },
+        {
+          "key": "上映年度",
+          "value": "2003年2月18日"
+        },
+        {
+          "key": "片长",
+          "value": "5分"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://www.komaneko.com/index.html"
+        },
+        {
+          "key": "话数",
+          "value": "1"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 9,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 2,
+          "6": 3,
+          "7": 3,
+          "8": 0,
+          "9": 0,
+          "10": 1
+        },
+        "score": 6.6
+      },
+      "collection": {
+        "on_hold": 1,
+        "dropped": 5,
+        "wish": 3,
+        "collect": 12,
+        "doing": 0
+      },
+      "id": 212172,
+      "eps": 1,
+      "total_episodes": 1,
+      "meta_tags": [],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2001-06-04",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/fa/50/316377_mZBEE.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/fa/50/316377_mZBEE.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/fa/50/316377_mZBEE.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/fa/50/316377_mZBEE.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/fa/50/316377_mZBEE.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/fa/50/316377_mZBEE.jpg",
+      "summary": "",
+      "name": "ミニモニ. やるのだぴょん",
+      "name_cn": "",
+      "tags": [
+        {
+          "name": "泡面番",
+          "count": 1,
+          "total_count": 158109
+        },
+        {
+          "name": "子供向",
+          "count": 1,
+          "total_count": 13958
+        },
+        {
+          "name": "日本",
+          "count": 1,
+          "total_count": 319856
+        },
+        {
+          "name": "TV",
+          "count": 1,
+          "total_count": 1455511
+        }
+      ],
+      "infobox": [
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "Mini Moni Yaru no da Pyon!"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "66"
+        },
+        {
+          "key": "放送开始",
+          "value": "2001年6月4日"
+        },
+        {
+          "key": "播放结束",
+          "value": "2001年10月26日"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 0,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 0
+      },
+      "collection": {
+        "on_hold": 1,
+        "dropped": 5,
+        "wish": 6,
+        "collect": 2,
+        "doing": 2
+      },
+      "id": 316377,
+      "eps": 66,
+      "total_episodes": 52,
+      "meta_tags": [
+        "TV",
+        "日本"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2000-07-27",
+      "platform": "WEB",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/98/c9/294104_60j39.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/98/c9/294104_60j39.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/98/c9/294104_60j39.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/98/c9/294104_60j39.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/98/c9/294104_60j39.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/98/c9/294104_60j39.jpg",
+      "summary": "The adventures of the female superheroes and supervillains of Gotham City.",
+      "name": "Gotham Girls",
+      "name_cn": "哥谭妹子",
+      "tags": [
+        {
+          "name": "空",
+          "count": 1,
+          "total_count": 696
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "哥谭妹子"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "Gotham Girls Season 1"
+            },
+            {
+              "v": "高谭妹子"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "11"
+        },
+        {
+          "key": "放送开始",
+          "value": "2000年7月27日"
+        },
+        {
+          "key": "官方网站",
+          "value": "https://www.warnerbros.com/landing/"
+        },
+        {
+          "key": "播放结束",
+          "value": "2000年12月14日"
+        },
+        {
+          "key": "Copyright",
+          "value": "Warner Bros. Animation"
+        },
+        {
+          "key": "语言",
+          "value": "English"
+        },
+        {
+          "key": "国家",
+          "value": "USA"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 1,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 6
+      },
+      "collection": {
+        "on_hold": 1,
+        "dropped": 3,
+        "wish": 1,
+        "collect": 5,
+        "doing": 1
+      },
+      "id": 294104,
+      "eps": 11,
+      "total_episodes": 11,
+      "meta_tags": [
+        "WEB"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2003-06-26",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/b0/e7/325267_bWUdq.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/b0/e7/325267_bWUdq.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/b0/e7/325267_bWUdq.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/b0/e7/325267_bWUdq.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/b0/e7/325267_bWUdq.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/b0/e7/325267_bWUdq.jpg",
+      "summary": "世界最著名的海洋探险家的科考传奇世界自然基金会隆重推荐的科普动画。 该片讲述的是世界最著名的海洋科考家库里克船长的海上探险旅程，并且解开了大海深处的秘密。\r\n——简介来自豆瓣",
+      "name": "Jacques Cousteau's Ocean Tales",
+      "name_cn": "雅克·库斯托的海洋传说",
+      "tags": [
+        {
+          "name": "欧美",
+          "count": 4,
+          "total_count": 77353
+        },
+        {
+          "name": "TV",
+          "count": 3,
+          "total_count": 1215548
+        },
+        {
+          "name": "童年",
+          "count": 2,
+          "total_count": 86866
+        },
+        {
+          "name": "自然科学",
+          "count": 2,
+          "total_count": 2
+        },
+        {
+          "name": "冒险",
+          "count": 2,
+          "total_count": 42678
+        },
+        {
+          "name": "科幻",
+          "count": 2,
+          "total_count": 210728
+        },
+        {
+          "name": "动漫世界",
+          "count": 1,
+          "total_count": 109
+        },
+        {
+          "name": "法国",
+          "count": 1,
+          "total_count": 2892
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "雅克·库斯托的海洋传说"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "Les aventures fantastiques du commandant cousteau"
+            },
+            {
+              "v": "Ocean Tales Season"
+            },
+            {
+              "v": "海洋传奇"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "26"
+        },
+        {
+          "key": "放送开始",
+          "value": "2003年6月26日"
+        },
+        {
+          "key": "播放电视台",
+          "value": "France 3"
+        },
+        {
+          "key": "导演",
+          "value": "Kisler"
+        },
+        {
+          "key": "音乐",
+          "value": "Claude Castonguay"
+        },
+        {
+          "key": "脚本",
+          "value": "Stephan Dubreuil, Nadine Lamari, Lorenzo Orzari, Yves Paccalet"
+        },
+        {
+          "key": "剪辑",
+          "value": "Robert E. Newton"
+        },
+        {
+          "key": "制作",
+          "value": "Dargaud Marina, Vivatoon, Animation Enterprises"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 3,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 2,
+          "9": 0,
+          "10": 1
+        },
+        "score": 8.7
+      },
+      "collection": {
+        "on_hold": 2,
+        "dropped": 2,
+        "wish": 3,
+        "collect": 7,
+        "doing": 0
+      },
+      "id": 325267,
+      "eps": 26,
+      "total_episodes": 26,
+      "meta_tags": [
+        "TV",
+        "欧美"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2002-09-02",
+      "platform": "WEB",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/84/ed/404759_jnJBR.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/84/ed/404759_jnJBR.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/84/ed/404759_jnJBR.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/84/ed/404759_jnJBR.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/84/ed/404759_jnJBR.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/84/ed/404759_jnJBR.jpg",
+      "summary": "Music video directed by Katsuki Tanaka for the Exploitation Edit of Frogtoise by German musician Schneider TM (Dirk Dresselhaus).",
+      "name": "Frogtoise",
+      "name_cn": "",
+      "tags": [
+        {
+          "name": "MV",
+          "count": 1,
+          "total_count": 3840
+        },
+        {
+          "name": "日德合作",
+          "count": 1,
+          "total_count": 1
+        },
+        {
+          "name": "WEB",
+          "count": 1,
+          "total_count": 60288
+        },
+        {
+          "name": "空",
+          "count": 1,
+          "total_count": 1450
+        }
+      ],
+      "infobox": [
+        {
+          "key": "话数",
+          "value": "1"
+        },
+        {
+          "key": "放送开始",
+          "value": "2002年9月2日"
+        },
+        {
+          "key": "监督",
+          "value": "田中克己"
+        },
+        {
+          "key": "原画",
+          "value": "牧鉄兵"
+        },
+        {
+          "key": "类型",
+          "value": "MV"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 2,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 1,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1
+        },
+        "score": 8
+      },
+      "collection": {
+        "on_hold": 0,
+        "dropped": 2,
+        "wish": 1,
+        "collect": 3,
+        "doing": 1
+      },
+      "id": 404759,
+      "eps": 1,
+      "total_episodes": 1,
+      "meta_tags": [
+        "WEB"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2004-04-15",
+      "platform": "剧场版",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/52/ac/425946_84hc3.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/52/ac/425946_84hc3.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/52/ac/425946_84hc3.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/52/ac/425946_84hc3.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/52/ac/425946_84hc3.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/52/ac/425946_84hc3.jpg",
+      "summary": "2004年4月15日より福岡青少年科学館ほか科学館上映された日本科学未来館企画の映像コンデンツ。アトムのデジタルアニメーションを交えながら実際のロボット技術を紹介していく。",
+      "name": "ROBOT〜夢のアストロボーイへ〜",
+      "name_cn": "",
+      "tags": [
+        {
+          "name": "空",
+          "count": 1,
+          "total_count": 1451
+        },
+        {
+          "name": "剧场版",
+          "count": 1,
+          "total_count": 680924
+        }
+      ],
+      "infobox": [
+        {
+          "key": "上映年度",
+          "value": "2004年4月15日"
+        },
+        {
+          "key": "其他",
+          "value": "科学館上映作品"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 0,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 0
+      },
+      "collection": {
+        "on_hold": 0,
+        "dropped": 2,
+        "wish": 1,
+        "collect": 1,
+        "doing": 0
+      },
+      "id": 425946,
+      "eps": 0,
+      "total_episodes": 0,
+      "meta_tags": [
+        "剧场版"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2000-02-26",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/0e/39/463546_VA8pP.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/0e/39/463546_VA8pP.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/0e/39/463546_VA8pP.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/0e/39/463546_VA8pP.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/0e/39/463546_VA8pP.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/0e/39/463546_VA8pP.jpg",
+      "summary": "",
+      "name": "Fix und Foxi",
+      "name_cn": "小狐狸兄弟",
+      "tags": [
+        {
+          "name": "欧美",
+          "count": 2,
+          "total_count": 81378
+        },
+        {
+          "name": "TV",
+          "count": 1,
+          "total_count": 1289614
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "小狐狸兄弟"
+        },
+        {
+          "key": "别名",
+          "value": [
+            {
+              "v": "Fix & Foxi and Friends"
+            }
+          ]
+        },
+        {
+          "key": "话数",
+          "value": "52"
+        },
+        {
+          "key": "放送开始",
+          "value": "2000年2月26日"
+        },
+        {
+          "key": "播放电视台",
+          "value": "KiKa"
+        },
+        {
+          "key": "播放结束",
+          "value": "2002年"
+        },
+        {
+          "key": "原作",
+          "value": "Rolf Kauka"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 0,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 0
+      },
+      "collection": {
+        "on_hold": 0,
+        "dropped": 2,
+        "wish": 2,
+        "collect": 2,
+        "doing": 0
+      },
+      "id": 463546,
+      "eps": 52,
+      "total_episodes": 52,
+      "meta_tags": [
+        "TV",
+        "欧美"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2004-07-16",
+      "platform": "剧场版",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/59/64/532347_VS4l1.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/59/64/532347_VS4l1.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/59/64/532347_VS4l1.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/59/64/532347_VS4l1.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/59/64/532347_VS4l1.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/59/64/532347_VS4l1.jpg",
+      "summary": "　　世界首部粤剧动画电影《刁蛮公主戆驸马》\r\n　　这是一部著名粤剧曲目，描写的是皇帝女凤霞公主与三关主帅孟飞雄因遇事分歧在殿上“互审”，却因此产生爱意，经过一番新婚波折，公主与驸马终于领悟到夫妻间应该互相尊重，以和为贵，家庭才能美满幸福。西戎北狄藉口凤霞公主嘲笑他们的陀背跛足使臣而兴兵侵犯华夏。三关元帅孟飞雄破敌擒将，因公主嘲辱使臣招来外患，乃回朝请旨究罪。 凤霞公主聪明秀丽，深为帝后娇纵，金殿上唇枪舌剑，折服了两员俘将，使孟飞雄倾心。公主亦爱孟飞雄智勇轩昂，帝后于是许婚。成亲之日，飞雄使气，公主刁蛮，遂使良宵虚度，驸马还被贬出家。了空禅师是个有心之人，在他摆布下，这对冤家，终成恩爱夫妻。",
+      "name": "刁蛮公主戆驸马",
+      "name_cn": "",
+      "tags": [
+        {
+          "name": "剧场版",
+          "count": 2,
+          "total_count": 633735
+        }
+      ],
+      "infobox": [
+        {
+          "key": "上映年度",
+          "value": "2004年7月16日"
+        },
+        {
+          "key": "片长",
+          "value": "101分钟"
+        },
+        {
+          "key": "导演",
+          "value": "红线女、张长亮"
+        },
+        {
+          "key": "策划",
+          "value": "陈建华、周素勤、陶诚，制作策划：陈伟光"
+        },
+        {
+          "key": "监制",
+          "value": "林西平、红线女、张长亮"
+        },
+        {
+          "key": "艺术总监",
+          "value": "红线女"
+        },
+        {
+          "key": "原作",
+          "value": "剧本原著：马师曾"
+        },
+        {
+          "key": "脚本",
+          "value": "改编：郭铭志、红线女"
+        },
+        {
+          "key": "音乐",
+          "value": "侯穗光"
+        },
+        {
+          "key": "录音",
+          "value": "黄明光"
+        },
+        {
+          "key": "拟音",
+          "value": "邵希翎"
+        },
+        {
+          "key": "动画导演",
+          "value": "张长亮"
+        },
+        {
+          "key": "动画台本",
+          "value": "张长亮、丘峰"
+        },
+        {
+          "key": "人物设定",
+          "value": "造型：李智涛、谢骞、陈兆胤"
+        },
+        {
+          "key": "背景设定",
+          "value": "场景：李智涛、谢骞、陈兆胤"
+        },
+        {
+          "key": "美术",
+          "value": "张长亮、夏念"
+        },
+        {
+          "key": "设计稿",
+          "value": "赵彬、刘屹、李常春"
+        },
+        {
+          "key": "原画",
+          "value": "余海鹰、黄建丰、惠征"
+        },
+        {
+          "key": "作画监督",
+          "value": "卓思农、惠征、赵彬"
+        },
+        {
+          "key": "补间动画",
+          "value": "常丽文、杜苑薇"
+        },
+        {
+          "key": "背景美术",
+          "value": "背景绘画：夏念"
+        },
+        {
+          "key": "上色",
+          "value": "陈碧芬、庄碧随、胡楚贤、郝冬梅"
+        },
+        {
+          "key": "合成",
+          "value": "庄媛媛、郝冬梅"
+        },
+        {
+          "key": "特效",
+          "value": "电脑特效：李智涛、周磊"
+        },
+        {
+          "key": "剪辑",
+          "value": "陈伟光、李智涛"
+        },
+        {
+          "key": "动画制作",
+          "value": "动影时代有限公司"
+        },
+        {
+          "key": "出品",
+          "value": "珠江电影制片公司、红线女艺术中心，出品人：廖曙辉、红线女"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 0,
+        "count": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "score": 0
+      },
+      "collection": {
+        "on_hold": 0,
+        "dropped": 1,
+        "wish": 1,
+        "collect": 2,
+        "doing": 0
+      },
+      "id": 532347,
+      "eps": 0,
+      "total_episodes": 0,
+      "meta_tags": [
+        "剧场版",
+        "恋爱",
+        "中国"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "anime-daily-year-v1",
+    "anime": {
+      "date": "2015-01-08",
+      "platform": "TV",
+      "images": {
+        "small": "https://lain.bgm.tv/r/200/pic/cover/l/f0/77/116867_94tNh.jpg",
+        "grid": "https://lain.bgm.tv/r/100/pic/cover/l/f0/77/116867_94tNh.jpg",
+        "large": "https://lain.bgm.tv/pic/cover/l/f0/77/116867_94tNh.jpg",
+        "medium": "https://lain.bgm.tv/r/800/pic/cover/l/f0/77/116867_94tNh.jpg",
+        "common": "https://lain.bgm.tv/r/400/pic/cover/l/f0/77/116867_94tNh.jpg"
+      },
+      "image": "https://lain.bgm.tv/pic/cover/l/f0/77/116867_94tNh.jpg",
+      "summary": "为了让人们能在和谐的声音中生活，“音之精灵”于世界中到处进行着调音。在培养“音之精灵”的学院中，有五个吊车尾学生，学校给这五个人准备了特别的任务……\r\n\r\n是动画、舞台、俳优、漫画、音乐五合一计划「PUNKISS！」的中心项目。",
+      "name": "ぱんきす!2次元",
+      "name_cn": "PUNKISS！2次元",
+      "tags": [
+        {
+          "name": "泡面番",
+          "count": 30,
+          "total_count": 157720
+        },
+        {
+          "name": "2015年1月",
+          "count": 15,
+          "total_count": 18259
+        },
+        {
+          "name": "TV",
+          "count": 15,
+          "total_count": 1448436
+        },
+        {
+          "name": "原创",
+          "count": 14,
+          "total_count": 637463
+        },
+        {
+          "name": "DLE",
+          "count": 11,
+          "total_count": 1005
+        },
+        {
+          "name": "2015",
+          "count": 9,
+          "total_count": 70381
+        },
+        {
+          "name": "音乐",
+          "count": 9,
+          "total_count": 105964
+        },
+        {
+          "name": "萌",
+          "count": 7,
+          "total_count": 72333
+        },
+        {
+          "name": "PUNKISS！2次元",
+          "count": 4,
+          "total_count": 4
+        },
+        {
+          "name": "2015年",
+          "count": 2,
+          "total_count": 4467
+        },
+        {
+          "name": "『TVA』",
+          "count": 1,
+          "total_count": 1214
+        },
+        {
+          "name": "中野守",
+          "count": 1,
+          "total_count": 7
+        },
+        {
+          "name": "泡面",
+          "count": 1,
+          "total_count": 10728
+        },
+        {
+          "name": "日本",
+          "count": 1,
+          "total_count": 315645
+        },
+        {
+          "name": "篠原ぱらこ",
+          "count": 1,
+          "total_count": 17
+        },
+        {
+          "name": "大宫一人",
+          "count": 1,
+          "total_count": 1
+        },
+        {
+          "name": "二次元",
+          "count": 1,
+          "total_count": 201
+        }
+      ],
+      "infobox": [
+        {
+          "key": "中文名",
+          "value": "PUNKISS！2次元"
+        },
+        {
+          "key": "话数",
+          "value": "24"
+        },
+        {
+          "key": "放送开始",
+          "value": "2015年1月8日"
+        },
+        {
+          "key": "放送星期",
+          "value": "星期四"
+        },
+        {
+          "key": "官方网站",
+          "value": "http://www.pankis.net/"
+        },
+        {
+          "key": "播放电视台",
+          "value": "BS11"
+        },
+        {
+          "key": "其他电视台",
+          "value": "ニコニコチャンネル"
+        },
+        {
+          "key": "播放结束",
+          "value": "2015年6月18日"
+        },
+        {
+          "key": "导演",
+          "value": "篠原ぱらこ"
+        },
+        {
+          "key": "Copyright",
+          "value": "©2014 pankis"
+        },
+        {
+          "key": "脚本",
+          "value": "中野守、篠原ぱらこ"
+        },
+        {
+          "key": "作画监督",
+          "value": "高道麻樹子"
+        },
+        {
+          "key": "音响监督",
+          "value": "はたしょう二"
+        }
+      ],
+      "rating": {
+        "rank": 0,
+        "total": 39,
+        "count": {
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 3,
+          "5": 17,
+          "6": 6,
+          "7": 7,
+          "8": 4,
+          "9": 0,
+          "10": 0
+        },
+        "score": 5.6
+      },
+      "collection": {
+        "on_hold": 8,
+        "dropped": 33,
+        "wish": 18,
+        "collect": 49,
+        "doing": 11
+      },
+      "id": 116867,
+      "eps": 24,
+      "total_episodes": 24,
+      "meta_tags": [
+        "TV",
+        "日本",
+        "原创"
+      ],
+      "volumes": 0,
+      "series": false,
+      "locked": false,
+      "nsfw": false,
+      "type": 2
+    }
+  }
+]
