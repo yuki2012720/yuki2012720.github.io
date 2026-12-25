@@ -1,0 +1,1447 @@
+[
+  {
+    "date": "2026-12-13",
+    "poolKey": "2010-2014",
+    "poolLabel": "2010–2014",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "あの日見た花の名前を僕達はまだ知らない。",
+      "description": "6 girls and boys create a group called 'Super Piece Buster'. They were unseparated until one of them, Honma \"Menma\" Meiko passed away and separated her 5 friends. \n\n10 years later, Menma appears in front of her now grownup friend Yadomi \"Jintan\" Jinta. Menma asks Jintan to fulfill a wish that she can’t remember to move on to the next life. That’s where you come in.\n\nThe PSP game has a branching story and multiple endings made just for the game. On top of the visual novel component, this game has a communication mini-game where you can talk to a 3D model of Menma everyday.\n\n[edited from [url=http://www.siliconera.com/2012/05/02/anohana-the-flower-we-saw-that-day-game-coming-to-psp-with-multiple-endings/]SiliconEra[/url]]",
+      "developers": [
+        {
+          "id": "p2708",
+          "name": "guyzware Inc."
+        }
+      ],
+      "id": "v10109",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/44/91944.jpg",
+        "url": "https://t.vndb.org/cv/44/91944.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "ja",
+        "zh-Hans"
+      ],
+      "length": 3,
+      "rating": 73.7,
+      "released": "2012-08-30",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 3
+        },
+        {
+          "id": "g48",
+          "name": "High School",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g148",
+          "name": "Multiple Endings",
+          "rating": 2
+        },
+        {
+          "id": "g168",
+          "name": "Life and Death Drama",
+          "rating": 2
+        },
+        {
+          "id": "g185",
+          "name": "Ghost Heroine",
+          "rating": 2.5
+        },
+        {
+          "id": "g191",
+          "name": "Heroine with Glasses",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 3
+        },
+        {
+          "id": "g297",
+          "name": "Map Movement",
+          "rating": 2
+        },
+        {
+          "id": "g596",
+          "name": "Nakige",
+          "rating": 3
+        },
+        {
+          "id": "g760",
+          "name": "Summer",
+          "rating": 2.33333325386047
+        },
+        {
+          "id": "g811",
+          "name": "Group of Friends",
+          "rating": 2
+        },
+        {
+          "id": "g875",
+          "name": "Twin Tail Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g3022",
+          "name": "Backlog Jump",
+          "rating": 2
+        },
+        {
+          "id": "g3119",
+          "name": "Based on an Anime",
+          "rating": 3
+        },
+        {
+          "id": "g3212",
+          "name": "Flat Tints Only",
+          "rating": 3
+        }
+      ],
+      "title": "Ano Hi Mita Hana no Namae o Bokutachi wa Mada Shiranai.",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "あの日見た花の名前を僕達はまだ知らない。"
+        }
+      ],
+      "votecount": 16
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "Run away 2 is a scary story about a teenage boy who can’t stand one of his teachers. After a series of bizarre accidents, he begins to suspect that the teacher may somehow be involved.\n\n[From Steam (removed)]",
+      "developers": [
+        {
+          "id": "p6893",
+          "name": "BCH waves studio"
+        }
+      ],
+      "id": "v23061",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/12/80212.jpg",
+        "url": "https://t.vndb.org/cv/12/80212.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [],
+      "length": 1,
+      "rating": null,
+      "released": "2018-05-24",
+      "tags": [
+        {
+          "id": "g3355",
+          "name": "Stock Sprites",
+          "rating": 2
+        }
+      ],
+      "title": "Run away 2",
+      "titles": [
+        {
+          "lang": "ru",
+          "title": "Run away 2"
+        }
+      ],
+      "votecount": 2
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "poolKey": "2020-now",
+    "poolLabel": "2020 年至今",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "Прости меня",
+      "description": "Blizzard. A boy wades through the snow to find a treasure that will supposedly make amends to his mother. The boy does not know whether his friend has deceived him and whether the treasure is real. However, the only thing left to do is to move forward \n\n[Translated from [url=https://vk.com/topic-223504963_49583002]VK[/url]]",
+      "developers": [
+        {
+          "id": "p25281",
+          "name": "Airful"
+        }
+      ],
+      "id": "v57743",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/05/112705.jpg",
+        "url": "https://t.vndb.org/cv/05/112705.jpg",
+        "violence": 0,
+        "votecount": 12
+      },
+      "languages": [
+        "ru"
+      ],
+      "length": 1,
+      "rating": null,
+      "released": "2024-01-14",
+      "tags": [
+        {
+          "id": "g1947",
+          "name": "Game Jam",
+          "rating": 2
+        }
+      ],
+      "title": "Prosti menya",
+      "titles": [
+        {
+          "lang": "ru",
+          "title": "Прости меня"
+        }
+      ],
+      "votecount": 1
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "ドラゴンシティ",
+      "description": "One day hero is taken to a different world. And in this world women are taught to respond to desires of men.\n\n[From [url=http://vndbreview.blogspot.com/2017/05/vn-of-month-january-1991.html]vndbreview[/url]]",
+      "developers": [
+        {
+          "id": "p5032",
+          "name": "Fairytale X-Shitei"
+        }
+      ],
+      "id": "v8850",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/27/87127.jpg",
+        "url": "https://t.vndb.org/cv/27/87127.jpg",
+        "violence": 0,
+        "votecount": 13
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": 2,
+      "rating": null,
+      "released": "1991-01",
+      "tags": [
+        {
+          "id": "g23",
+          "name": "Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g145",
+          "name": "Linear Plot",
+          "rating": 2
+        },
+        {
+          "id": "g146",
+          "name": "Single Ending",
+          "rating": 2
+        },
+        {
+          "id": "g214",
+          "name": "Nukige",
+          "rating": 2
+        },
+        {
+          "id": "g304",
+          "name": "High Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g329",
+          "name": "Future Setting in a Fictional World",
+          "rating": 2
+        },
+        {
+          "id": "g743",
+          "name": "More Than Seven Heroines",
+          "rating": 2
+        },
+        {
+          "id": "g3843",
+          "name": "Framed GUI",
+          "rating": 2
+        }
+      ],
+      "title": "Dragon City",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "ドラゴンシティ"
+        }
+      ],
+      "votecount": 3
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": null,
+      "developers": [
+        {
+          "id": "p19443",
+          "name": "Rocket Icecream"
+        }
+      ],
+      "id": "v46451",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/38/69838.jpg",
+        "url": "https://t.vndb.org/cv/38/69838.jpg",
+        "violence": 0,
+        "votecount": 15
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2002-08-11",
+      "tags": [
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        }
+      ],
+      "title": "VP",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "VP"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "AR～忘れられた夏～",
+      "description": "The memory that was forgotten somewhere, the feelings that were sealed in it ...\n\nThe memory of green, wandering eyes. \n\nI forgot summer sky refection in the puddle, drops of tears, small lips and whispering voice.\n\nThis world is beautiful - gentle fragrance, soft warmth, protected sleep, gentle embrace, innocent smile.\n\nAll of these things are waiting for me as pieces of memories. All for just one wish.\n\n[Translated from [url=http://www.getchu.com/soft.phtml?id=181121]Getchu[/url]]",
+      "developers": [
+        {
+          "id": "p65",
+          "name": "CIRCUS"
+        }
+      ],
+      "id": "v406",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/45/95745.jpg",
+        "url": "https://t.vndb.org/cv/45/95745.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": 3,
+      "rating": 68.6,
+      "released": "2006-02-24",
+      "tags": [
+        {
+          "id": "g23",
+          "name": "Sexual Content",
+          "rating": 3
+        },
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g96",
+          "name": "Romance",
+          "rating": 3
+        },
+        {
+          "id": "g123",
+          "name": "Non-human Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g143",
+          "name": "Modern Day",
+          "rating": 2
+        },
+        {
+          "id": "g147",
+          "name": "Drama",
+          "rating": 3
+        },
+        {
+          "id": "g154",
+          "name": "Loli Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g201",
+          "name": "Protagonist's Childhood Friend as a Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g461",
+          "name": "Heroine with Zettai Ryouiki",
+          "rating": 2
+        },
+        {
+          "id": "g606",
+          "name": "Branching Plot",
+          "rating": 2
+        },
+        {
+          "id": "g760",
+          "name": "Summer",
+          "rating": 2.5
+        },
+        {
+          "id": "g1196",
+          "name": "White Haired Heroine",
+          "rating": 3
+        }
+      ],
+      "title": "AR ~Wasurerareta Natsu~",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "AR～忘れられた夏～"
+        }
+      ],
+      "votecount": 18
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "poolKey": "2010-2014",
+    "poolLabel": "2010–2014",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "私は父に恋をした",
+      "description": "An incest and true love themed ADV story about a daughter who had sex with her true father.\n\n[From [url=https://www.dlsite.com/maniax/work/=/product_id/RJ087251.html/]DLsite English[/url]]",
+      "developers": [
+        {
+          "id": "p2591",
+          "name": "LEAK"
+        }
+      ],
+      "id": "v9660",
+      "image": {
+        "sexual": 0.93,
+        "thumbnail": "https://t.vndb.org/cv/97/12197.jpg",
+        "url": "https://t.vndb.org/cv/97/12197.jpg",
+        "violence": 0,
+        "votecount": 15
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": 1,
+      "rating": null,
+      "released": "2011-11-30",
+      "tags": [
+        {
+          "id": "g23",
+          "name": "Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g1159",
+          "name": "Protagonist's Blood-related Daughter as a Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g1702",
+          "name": "Father/Daughter Incest",
+          "rating": 2
+        },
+        {
+          "id": "g3147",
+          "name": "Single Blowjob",
+          "rating": 2
+        }
+      ],
+      "title": "Watashi wa Chichi ni Koi o Shita",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "私は父に恋をした"
+        }
+      ],
+      "votecount": 1
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "Eddie isn't having a very good day. It's the day of the Sky Festival, but her wings don't work like everyone else's, so she can't go. And since all her friends are there, she's stuck alone in town. Alone, that is, until she hears someone calling from the tree above her head...\n\n~~~\n\nA Walk With A Cloud is a visual novel with point-and-click elements made for Yuri Jam 2019. Play as Eddie, a young bird person, and join her as she goes on a walk with the cloud girl who suddenly appears in her town.\n\n[From [url=https://littlerat.itch.io/a-walk-with-a-cloud]itch.io[/url]]",
+      "developers": [
+        {
+          "id": "p11235",
+          "name": "littlerat"
+        }
+      ],
+      "id": "v29746",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/62/125862.jpg",
+        "url": "https://t.vndb.org/cv/62/125862.jpg",
+        "violence": 0,
+        "votecount": 11
+      },
+      "languages": [
+        "en"
+      ],
+      "length": 1,
+      "rating": null,
+      "released": "2019-12-01",
+      "tags": [
+        {
+          "id": "g2",
+          "name": "Fantasy",
+          "rating": 2
+        },
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g123",
+          "name": "Non-human Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g134",
+          "name": "Female Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g268",
+          "name": "Only a Single Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g294",
+          "name": "Princess Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g350",
+          "name": "Interactive Adventure Game",
+          "rating": 1
+        },
+        {
+          "id": "g400",
+          "name": "Non-human Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g672",
+          "name": "Bad Ending(s)",
+          "rating": 2
+        },
+        {
+          "id": "g728",
+          "name": "Protagonist with a Face",
+          "rating": 2
+        },
+        {
+          "id": "g737",
+          "name": "Side Portraits",
+          "rating": 2
+        },
+        {
+          "id": "g1434",
+          "name": "Colored Name-tags",
+          "rating": 2
+        },
+        {
+          "id": "g1474",
+          "name": "Ending List",
+          "rating": 2
+        },
+        {
+          "id": "g1986",
+          "name": "Girl x Girl Romance Only",
+          "rating": 2
+        },
+        {
+          "id": "g2300",
+          "name": "Yuri Game Jam",
+          "rating": 2
+        },
+        {
+          "id": "g148",
+          "name": "Multiple Endings",
+          "rating": 2
+        }
+      ],
+      "title": "A Walk With A Cloud",
+      "titles": [
+        {
+          "lang": "en",
+          "title": "A Walk With A Cloud"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "poolKey": "2020-now",
+    "poolLabel": "2020 年至今",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "You're in love with Ako, your childhood best friend. But just as you're ready to tell her, an anonymous admirer steps in.\n\nNow the nights are restless, and something feels wrong. Very wrong.\n\n[From [url=https://akogamedev.itch.io/ako-a-yandere-love-story]Itch.io[/url]]",
+      "developers": [
+        {
+          "id": "p25738",
+          "name": "AkoGameDev"
+        }
+      ],
+      "id": "v58529",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/12/114512.jpg",
+        "url": "https://t.vndb.org/cv/12/114512.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "en",
+        "id"
+      ],
+      "length": 1,
+      "rating": 66.3,
+      "released": "2025-07-04",
+      "tags": [
+        {
+          "id": "g148",
+          "name": "Multiple Endings",
+          "rating": 2
+        },
+        {
+          "id": "g7",
+          "name": "Horror",
+          "rating": 2
+        },
+        {
+          "id": "g96",
+          "name": "Romance",
+          "rating": 2
+        },
+        {
+          "id": "g3130",
+          "name": "Pixel Art",
+          "rating": 2.5
+        },
+        {
+          "id": "g1426",
+          "name": "Stalking",
+          "rating": 2
+        },
+        {
+          "id": "g3520",
+          "name": "Psychological Horror",
+          "rating": 2.5
+        },
+        {
+          "id": "g737",
+          "name": "Side Portraits",
+          "rating": 2
+        },
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 3
+        },
+        {
+          "id": "g728",
+          "name": "Protagonist with a Face",
+          "rating": 2
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 3
+        },
+        {
+          "id": "g3741",
+          "name": "Character Movement",
+          "rating": 2
+        },
+        {
+          "id": "g268",
+          "name": "Only a Single Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g181",
+          "name": "One True End",
+          "rating": 2
+        },
+        {
+          "id": "g203",
+          "name": "Nameable Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g3663",
+          "name": "AI-generated Graphics",
+          "rating": 1
+        }
+      ],
+      "title": "Ako: A Yandere Love Story",
+      "titles": [
+        {
+          "lang": "en",
+          "title": "Ako: A Yandere Love Story"
+        }
+      ],
+      "votecount": 7
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "poolKey": "before-2000",
+    "poolLabel": "2000 年前",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "デゼニワールド",
+      "description": "This time the player is put in the role of an onscreen character - Dezeni Man, a fat dishevelled loser who bears some kind of resemblance to Hudson spokesperson Toshiyuki Takahashi (also known as Meijin Takahashi, who was also the main character of their Adventure Island series, although he denies the connection.) His goal - to infiltrate Dezeni World and disable the evil computer HAL3 (a parody of the HAL 9000 from 2001: A Space Odyssey, although in Japanese it's pronounced \"harumi\", a girl's name.)\n\n[From [url=http://www.hardcoregaming101.net/dezeniland/dezeniland.htm]hardcoregaming101[/url]]",
+      "developers": [
+        {
+          "id": "p540",
+          "name": "Hudson Soft"
+        }
+      ],
+      "id": "v9492",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/25/152125.jpg",
+        "url": "https://t.vndb.org/cv/25/152125.jpg",
+        "violence": 0,
+        "votecount": 6
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": 1,
+      "rating": null,
+      "released": "1985-12",
+      "tags": [
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g315",
+          "name": "Amusement Park",
+          "rating": 3
+        },
+        {
+          "id": "g350",
+          "name": "Interactive Adventure Game",
+          "rating": 2
+        },
+        {
+          "id": "g356",
+          "name": "Parody",
+          "rating": 2
+        },
+        {
+          "id": "g755",
+          "name": "Artificial Intelligence",
+          "rating": 2
+        },
+        {
+          "id": "g1198",
+          "name": "Ugly Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g1526",
+          "name": "Title Parody",
+          "rating": 3
+        },
+        {
+          "id": "g1998",
+          "name": "Text Parser",
+          "rating": 3
+        },
+        {
+          "id": "g3005",
+          "name": "Major Antagonist",
+          "rating": 2
+        }
+      ],
+      "title": "Dezeni World",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "デゼニワールド"
+        }
+      ],
+      "votecount": 1
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "poolKey": "2000-2004",
+    "poolLabel": "2000–2004",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "Flowers ～あなたに咲く花～",
+      "description": null,
+      "developers": [
+        {
+          "id": "p29532",
+          "name": "Sankakukan"
+        }
+      ],
+      "id": "v65201",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/54/133854.jpg",
+        "url": "https://t.vndb.org/cv/54/133854.jpg",
+        "violence": 0,
+        "votecount": 10
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2001-02-25",
+      "tags": [
+        {
+          "id": "g2002",
+          "name": "Boy x Boy Romance Only",
+          "rating": 2
+        }
+      ],
+      "title": "Flowers ～ Anata ni Saku Hana～",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "Flowers ～あなたに咲く花～"
+        }
+      ],
+      "votecount": 0
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "poolKey": "2005-2009",
+    "poolLabel": "2005–2009",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "ふぁいなる・あぷろーち2～1st priority～",
+      "description": "Makoto, a high school student, lost his parents a while ago, and he now lives at his mother's friend house. Just on the valentine's day, Anna, a popular idol, suddenly comes to his house and they get engaged. It seems Anna is tricked to marry Makoto. Though they object, they are forced to live together. However, his younger sister comes back abroad as well to live with them...\n\n[From Himeyashop]",
+      "developers": [
+        {
+          "id": "p22",
+          "name": "Princess Soft"
+        }
+      ],
+      "id": "v1348",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/53/96653.jpg",
+        "url": "https://t.vndb.org/cv/53/96653.jpg",
+        "violence": 0,
+        "votecount": 12
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": null,
+      "rating": 68.2,
+      "released": "2008-02-28",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 3
+        },
+        {
+          "id": "g47",
+          "name": "School",
+          "rating": 3
+        },
+        {
+          "id": "g96",
+          "name": "Romance",
+          "rating": 3
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 3
+        },
+        {
+          "id": "g147",
+          "name": "Drama",
+          "rating": 2
+        },
+        {
+          "id": "g148",
+          "name": "Multiple Endings",
+          "rating": 3
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 3
+        },
+        {
+          "id": "g672",
+          "name": "Bad Ending(s)",
+          "rating": 2
+        },
+        {
+          "id": "g1336",
+          "name": "Ear-Cleaning",
+          "rating": 2
+        }
+      ],
+      "title": "Final Approach 2 ~1st Priority~",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "ふぁいなる・あぷろーち2～1st priority～"
+        }
+      ],
+      "votecount": 8
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "poolKey": "2010-2014",
+    "poolLabel": "2010–2014",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "ヒミツのオトメ ～ボクが女の子になった理由～",
+      "description": "One day Kazuki Kurachi, successor of a dojo and the protagonist of this story, is made to wear female clothes by his sister. While doing so he witnesses a bank robbery and saves a girl who was taken hostage. Impressed by his abilities and not seeing through his disguise, the girl makes Kurachi her bodyguard, and the protagonist starts to attend all-girls school as a female student Natsuki.",
+      "developers": [
+        {
+          "id": "p781",
+          "name": "Etoiles"
+        }
+      ],
+      "id": "v10931",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv/52/26152.jpg",
+        "url": "https://t.vndb.org/cv/52/26152.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": 3,
+      "rating": 68.3,
+      "released": "2012-11-30",
+      "tags": [
+        {
+          "id": "g23",
+          "name": "Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2.75
+        },
+        {
+          "id": "g48",
+          "name": "High School",
+          "rating": 1.75
+        },
+        {
+          "id": "g96",
+          "name": "Romance",
+          "rating": 2
+        },
+        {
+          "id": "g104",
+          "name": "Comedy",
+          "rating": 2.25
+        },
+        {
+          "id": "g133",
+          "name": "Male Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g139",
+          "name": "Fighting Protagonist",
+          "rating": 1
+        },
+        {
+          "id": "g186",
+          "name": "Ojousama Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g236",
+          "name": "Low Sexual Content",
+          "rating": 1
+        },
+        {
+          "id": "g252",
+          "name": "Protagonist's Sister as a Support Character",
+          "rating": 2
+        },
+        {
+          "id": "g338",
+          "name": "Comedic Love Triangle",
+          "rating": 1
+        },
+        {
+          "id": "g380",
+          "name": "Early Sexual Content",
+          "rating": 1.66666662693024
+        },
+        {
+          "id": "g421",
+          "name": "Trap Protagonist",
+          "rating": 3
+        },
+        {
+          "id": "g423",
+          "name": "All-girls School",
+          "rating": 2
+        },
+        {
+          "id": "g425",
+          "name": "Bodyguard Protagonist",
+          "rating": 1.75
+        },
+        {
+          "id": "g572",
+          "name": "Martial Artist Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g578",
+          "name": "Protagonist's Kouhai as a Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g606",
+          "name": "Branching Plot",
+          "rating": 2
+        },
+        {
+          "id": "g728",
+          "name": "Protagonist with a Face",
+          "rating": 2.75
+        },
+        {
+          "id": "g733",
+          "name": "Defloration",
+          "rating": 2
+        },
+        {
+          "id": "g735",
+          "name": "Sex in Public Places",
+          "rating": 1.5
+        },
+        {
+          "id": "g737",
+          "name": "Side Portraits",
+          "rating": 1.5
+        },
+        {
+          "id": "g756",
+          "name": "Only Virgin Heroines",
+          "rating": 2
+        },
+        {
+          "id": "g800",
+          "name": "Extremely (un)Lucky Heroine",
+          "rating": 3
+        },
+        {
+          "id": "g874",
+          "name": "Pretending Heroine",
+          "rating": 1
+        },
+        {
+          "id": "g875",
+          "name": "Twin Tail Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g904",
+          "name": "Super Deformed CGs",
+          "rating": 1.66666662693024
+        },
+        {
+          "id": "g920",
+          "name": "Student Council President Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g1165",
+          "name": "Arranged Marriage",
+          "rating": 1
+        },
+        {
+          "id": "g1297",
+          "name": "Doggy Style",
+          "rating": 1
+        },
+        {
+          "id": "g1581",
+          "name": "Cowgirl",
+          "rating": 2
+        },
+        {
+          "id": "g1735",
+          "name": "Standing Sex",
+          "rating": 2
+        },
+        {
+          "id": "g2067",
+          "name": "Humping",
+          "rating": 1
+        },
+        {
+          "id": "g2109",
+          "name": "Sexual Blindfold",
+          "rating": 2.5
+        },
+        {
+          "id": "g2184",
+          "name": "Boobs on Glass",
+          "rating": 1
+        },
+        {
+          "id": "g2228",
+          "name": "Sex at School",
+          "rating": 1
+        }
+      ],
+      "title": "Himitsu no Otome ~Boku ga Onna no Ko ni Natta Wake~",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "ヒミツのオトメ ～ボクが女の子になった理由～"
+        }
+      ],
+      "votecount": 28
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "poolKey": "2015-2019",
+    "poolLabel": "2015–2019",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": null,
+      "description": "Buckle up for the road trip of your dreams! The GPS is set for Hollywood, and the van is filled with attractive new friends. What could go wrong?\n\nAfter graduating college in New York City, four artistic friends decide to move west for Hollywood. They pack their van and embark on the cross-country road trip of their dreams. But when a strange event brings every horror movie villain to life, they encounter their nightmares. With monsters stalking the bold, wide country ahead, our heroes must make a decision: Run, Hide, or Fight?\n\n[From [URL=https://nix-hydra-games.itch.io/roadkill]itch.io[/URL]]",
+      "developers": [
+        {
+          "id": "p6955",
+          "name": "Nix Hydra Games, Inc."
+        }
+      ],
+      "id": "v30686",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv/44/49944.jpg",
+        "url": "https://t.vndb.org/cv/44/49944.jpg",
+        "violence": 0,
+        "votecount": 14
+      },
+      "languages": [
+        "en"
+      ],
+      "length": null,
+      "rating": null,
+      "released": "2019-12-18",
+      "tags": [
+        {
+          "id": "g7",
+          "name": "Horror",
+          "rating": 2
+        },
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g104",
+          "name": "Comedy",
+          "rating": 2
+        },
+        {
+          "id": "g203",
+          "name": "Nameable Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g235",
+          "name": "No Sexual Content",
+          "rating": 2
+        },
+        {
+          "id": "g286",
+          "name": "Road Trip",
+          "rating": 2.5
+        },
+        {
+          "id": "g542",
+          "name": "Otome Game",
+          "rating": 2
+        },
+        {
+          "id": "g659",
+          "name": "Musician Heroine",
+          "rating": 2
+        },
+        {
+          "id": "g696",
+          "name": "Artist Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g811",
+          "name": "Group of Friends",
+          "rating": 2
+        },
+        {
+          "id": "g1036",
+          "name": "Hero with Glasses",
+          "rating": 2
+        },
+        {
+          "id": "g1146",
+          "name": "Modern Day United States of America",
+          "rating": 2.5
+        },
+        {
+          "id": "g1197",
+          "name": "Dark Skinned Hero",
+          "rating": 2
+        },
+        {
+          "id": "g1535",
+          "name": "Writer Hero",
+          "rating": 2
+        },
+        {
+          "id": "g1536",
+          "name": "Actor Hero",
+          "rating": 2
+        },
+        {
+          "id": "g1974",
+          "name": "Both Male and Female Love Interests",
+          "rating": 2
+        },
+        {
+          "id": "g2026",
+          "name": "Zombie",
+          "rating": 2
+        },
+        {
+          "id": "g2218",
+          "name": "Portrait Orientation",
+          "rating": 2.5
+        },
+        {
+          "id": "g2986",
+          "name": "Microtransactions",
+          "rating": 3
+        },
+        {
+          "id": "g2988",
+          "name": "Non-binary Protagonist Option",
+          "rating": 2
+        },
+        {
+          "id": "g3010",
+          "name": "Protagonist's Pronoun Choice",
+          "rating": 3
+        }
+      ],
+      "title": "Roadkill",
+      "titles": [
+        {
+          "lang": "en",
+          "title": "Roadkill"
+        }
+      ],
+      "votecount": 2
+    }
+  },
+  {
+    "date": "2026-12-27",
+    "poolKey": "2020-now",
+    "poolLabel": "2020 年至今",
+    "algorithmVersion": "gal-daily-year-v1",
+    "game": {
+      "alttitle": "戦後と雑音。",
+      "description": "After the war, you were assigned to monitor someone to help suppress his PTSD. Fulfill your duty as a monitor by working as a housekeeper for the veteran/your former superior officer, Colonel Fabio.\n\n[Translated from [url=https://novelgame.jp/games/show/13414]Novelgame[/url]]",
+      "developers": [
+        {
+          "id": "p28380",
+          "name": "Tamako"
+        }
+      ],
+      "id": "v62892",
+      "image": {
+        "sexual": 0,
+        "thumbnail": "https://t.vndb.org/cv.t/20/126920.jpg",
+        "url": "https://t.vndb.org/cv/20/126920.jpg",
+        "violence": 0,
+        "votecount": 12
+      },
+      "languages": [
+        "ja"
+      ],
+      "length": 1,
+      "rating": null,
+      "released": "2026-03-02",
+      "tags": [
+        {
+          "id": "g32",
+          "name": "ADV",
+          "rating": 2
+        },
+        {
+          "id": "g913",
+          "name": "Hero with Psychological Problems",
+          "rating": 3
+        },
+        {
+          "id": "g2505",
+          "name": "Hero with Facial Hair",
+          "rating": 2
+        },
+        {
+          "id": "g1441",
+          "name": "Only a Single Hero",
+          "rating": 2
+        },
+        {
+          "id": "g973",
+          "name": "Adult Hero",
+          "rating": 2
+        },
+        {
+          "id": "g2212",
+          "name": "Unoriginal Soundtrack",
+          "rating": 2
+        },
+        {
+          "id": "g433",
+          "name": "Photographic Backgrounds",
+          "rating": 2
+        },
+        {
+          "id": "g134",
+          "name": "Female Protagonist",
+          "rating": 2
+        },
+        {
+          "id": "g542",
+          "name": "Otome Game",
+          "rating": 2
+        },
+        {
+          "id": "g148",
+          "name": "Multiple Endings",
+          "rating": 2
+        },
+        {
+          "id": "g1029",
+          "name": "Soldier Hero",
+          "rating": 2
+        },
+        {
+          "id": "g1379",
+          "name": "Oyaji Hero",
+          "rating": 3
+        },
+        {
+          "id": "g1121",
+          "name": "Yandere Hero",
+          "rating": 2
+        },
+        {
+          "id": "g3520",
+          "name": "Psychological Horror",
+          "rating": 2
+        },
+        {
+          "id": "g3914",
+          "name": "Post-War",
+          "rating": 2
+        }
+      ],
+      "title": "Sengo to Zatsuon.",
+      "titles": [
+        {
+          "lang": "ja",
+          "title": "戦後と雑音。"
+        }
+      ],
+      "votecount": 1
+    }
+  }
+]
